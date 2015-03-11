@@ -58,6 +58,7 @@ Memcached
 
     # apt-get install php5-dev libmemcache-dev
     # apt-get install php-pear
+    # apt-get install memcached php5-memcache
     # pecl download memcache
     # tar xzvf memcache-2.2.7.tgz
     # cd memcache-2.2.7/
