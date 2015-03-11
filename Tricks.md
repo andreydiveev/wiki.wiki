@@ -14,3 +14,6 @@ Adding public key to remote host:
 
 `ssh-copy-id -i .ssh/id_rsa.pub hostname`
     
+Memcached. External connections
+
+`# memcached -u nobody -d [-l 10.10.0.0]-m 128 -p61211`
