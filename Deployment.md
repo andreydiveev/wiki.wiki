@@ -20,6 +20,7 @@ Initial /etc/apt/sources.list
     # apt-get install mysql-server mysql-client
     # apt-get install php5-mysql
     # apt-get install php5-dev libmemcache-dev
+    # apt-get install php-pear
     # apt-get install nginx php5-cli php5-common sqlite php5-sqlite php5-cgi php5-fpm fcgiwrap mysql-server php5-mysql php5-curl php5-gd memcached php5-memcached siege
     # apt-get install mc
     # update-alternatives --config editor
@@ -57,7 +58,6 @@ MySQL
 
 Memcached
 
-    # apt-get install php-pear
     # apt-get install memcached php5-memcache
     # pecl download memcache
     # tar xzvf memcache-2.2.7.tgz
