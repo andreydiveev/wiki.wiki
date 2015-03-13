@@ -17,3 +17,7 @@ Adding public key to remote host:
 Memcached. External connections
 
 `# memcached -u nobody -d [-l 10.10.0.0]-m 128 -p61211`
+
+Sticky Bit
+
+`# chmod +t /tmp`
