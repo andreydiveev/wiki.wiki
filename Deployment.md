@@ -22,10 +22,7 @@ Initial /etc/apt/sources.list
     # apt-get install nginx php5-cli php5-common sqlite php5-sqlite php5-cgi php5-fpm fcgiwrap mysql-server php5-mysql php5-curl php5-gd memcached php5-memcached siege
     # apt-get install mc
     # update-alternatives --config editor
-    # apt-get install make
-    # apt-get install git
-    # apt-get install sshfs
-    # apt-get install htop
+    # apt-get install make git sshfs htop
     # apt-get install phpmyadmin
     # mkdir /var/www
     # ln -s /usr/share/phpmyadmin/ /var/www/phpmyadmin
