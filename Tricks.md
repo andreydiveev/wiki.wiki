@@ -21,3 +21,13 @@ Memcached. External connections
 Sticky Bit
 
 `# chmod +t /tmp`
+
+Tar extract
+
+    $ tar zxf archive.tar.gz
+    $ tar jxf archive.tar.bz2
+
+Tar create
+
+    $ tar -zcvf file.tar.gz /full/path
+    $ tar -jcvf file.tar.bz2 /full/path 
