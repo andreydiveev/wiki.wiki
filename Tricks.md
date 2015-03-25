@@ -31,3 +31,8 @@ Tar create
 
     $ tar -zcvf file.tar.gz /full/path
     $ tar -jcvf file.tar.bz2 /full/path 
+
+
+SSH2 Wrapper from PECL (Not tested)
+
+    https://extremeshok.com/5280/ubuntu-debian-install-php-ssh2-php-ssh-extension/
