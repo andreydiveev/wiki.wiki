@@ -29,7 +29,7 @@ Initial /etc/apt/sources.list
 GitHub
 
     # cd /var/www && mkdir social social/project && cd social
-    # git clone http://git@github.com:yiisoft/yii.git yii
+    # git clone https://github.com:yiisoft/yii.git yii
     # cd project
     # git init
     # git remote add origin git@github.com:andreydiveev/meet2.me.git
