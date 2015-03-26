@@ -40,7 +40,7 @@ GitHub
 
 MySQL
 
-    Comment line in /etc/mysql/my.cnf 
+    mcedit /etc/mysql/my.cnf 
     # bind 127.0.0.1
 
     GRANT ALL PRIVILEGES ON database.* TO username@"%" IDENTIFIED BY 'password' WITH GRANT OPTION;
