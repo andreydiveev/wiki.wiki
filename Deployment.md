@@ -40,8 +40,8 @@ GitHub
 
 MySQL
 
-    mcedit /etc/mysql/my.cnf 
-    # bind 127.0.0.1
+    # mcedit /etc/mysql/my.cnf 
+    Comment line # bind 127.0.0.1
 
     GRANT ALL PRIVILEGES ON database.* TO username@"%" IDENTIFIED BY 'password' WITH GRANT OPTION;
 
