@@ -46,8 +46,9 @@ MySQL
 
     # service mysql restart
 
-    GRANT ALL PRIVILEGES ON database.* TO username@"%" IDENTIFIED BY 'password' WITH GRANT OPTION;
-
+    GRANT ALL PRIVILEGES ON *.* TO root@"%" IDENTIFIED BY 'password' WITH GRANT OPTION;
+    FLUSH PRIVILEGES;
+    \q
 
 ********************************
 
