@@ -28,13 +28,12 @@ Initial /etc/apt/sources.list
 
 GitHub
 
-    # echo # meet2.me >> README.md
-    # git init
-    # git add README.md
-    # git commit -m "first commit"
-    # git remote add origin git@github.com:andreydiveev/meet2.me.git
-    # git push -u origin master
+    # cd /var/www && mkdir social social/project && cd social
     # git clone git@github.com:yiisoft/yii.git yii
+    # cd project
+    # git init
+    # git remote add origin git@github.com:andreydiveev/meet2.me.git
+    # git pull -u origin master
 
 ********************************
 
