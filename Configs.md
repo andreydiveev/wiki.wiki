@@ -26,3 +26,6 @@ phpMyAdmin
         }
     }
 
+MySQL Sheduler (/etc/mysql/my.cnf)
+
+    event_scheduler=on
