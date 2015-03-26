@@ -41,7 +41,10 @@ GitHub
 MySQL
 
     # mcedit /etc/mysql/my.cnf 
+
     Comment line # bind 127.0.0.1
+
+    # service mysql restart
 
     GRANT ALL PRIVILEGES ON database.* TO username@"%" IDENTIFIED BY 'password' WITH GRANT OPTION;
 
