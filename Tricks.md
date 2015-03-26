@@ -46,3 +46,6 @@ SSH2 Wrapper from PECL
     $ ln -s /etc/php5/mods-available/ssh2.ini /etc/php5/conf.d/20-ssh2.ini
     $ service php5-fpm restart
 
+PHP5-FPM memory usage
+
+    # ps -ylC php5-fpm --sort:rss
