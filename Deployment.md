@@ -70,3 +70,5 @@ Zabbix 2.2 for Debian 7:
     # mcedit /etc/zabbix/zabbix_agent.conf
     Server=10.0.0.5
     ServerActive=10.0.0.5
+
+    # ln -s /usr/share/zabbix/ /var/www/zabbix
