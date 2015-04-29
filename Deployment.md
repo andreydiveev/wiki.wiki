@@ -74,3 +74,8 @@ Zabbix 2.2 for Debian 7:
     ServerActive=10.0.0.5
 
     # ln -s /usr/share/zabbix/ /var/www/zabbix
+
+******************************************
+
+RedMine
+http://seyferseed.ru/ruby/ustanovka-redmine-2-6-na-debian-7-wheezy-apache-passenger.html
