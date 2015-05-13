@@ -33,6 +33,5 @@ VMware 1920x1080 Resolution
 
 Allow SSH 
 
-    sudo apt-get update
     sudo apt-get install openssh-server
     sudo ufw allow 22
