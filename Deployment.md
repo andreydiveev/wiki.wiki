@@ -79,3 +79,12 @@ Zabbix 2.2 for Debian 7:
 
 RedMine
 http://seyferseed.ru/ruby/ustanovka-redmine-2-6-na-debian-7-wheezy-apache-passenger.html
+
+******************************************
+
+ElasticSearch
+
+    # wget -qO - https://packages.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+    # echo "deb http://packages.elastic.co/elasticsearch/1.4/debian stable main" | sudo tee -a /etc/apt/sources.list
+    # sudo apt-get update && sudo apt-get install elasticsearch
+    # sudo update-rc.d elasticsearch defaults 95 10
