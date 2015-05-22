@@ -34,19 +34,18 @@ MySQL Sheduler (/etc/mysql/my.cnf)
 RedMine VirtualHost
 
     <VirtualHost *:80>
-     ServerName redmine.orgplan.ru
-     DocumentRoot /opt/redmine/current/public
+        ServerName redmine.orgplan.ru
+        DocumentRoot /opt/redmine/current/public
     
-    Options Indexes ExecCGI FollowSymLinks
-    PassengerResolveSymlinksInDocumentRoot on
-    RailsEnv production
-    RailsBaseURI /
+        Options Indexes ExecCGI FollowSymLinks
+        PassengerResolveSymlinksInDocumentRoot on
+        RailsEnv production
+        RailsBaseURI /
     
-    <Directory /opt/redmine/current/public>
+        <Directory /opt/redmine/current/public>
                     Options Indexes FollowSymLinks -MultiViews
                     Order allow,deny
                     Allow from all
                     AllowOverride All
-    </Directory>
-    
+        </Directory>
     </VirtualHost>
