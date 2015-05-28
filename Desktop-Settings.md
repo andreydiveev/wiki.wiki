@@ -35,3 +35,7 @@ Allow SSH
 
     sudo apt-get install openssh-server
     sudo ufw allow 22
+
+Bulk Rename
+
+    GPRename
