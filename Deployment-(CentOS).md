@@ -3,5 +3,6 @@
 Tarantula
 
     # yum install dbus dbus-python
+    # service messagebus start
 
 https://github.com/prove/tarantula/blob/master/README.md
