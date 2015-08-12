@@ -1,1 +1,7 @@
     # yum install mc make gcc readline-devel zlib-devel openssl-devel libyaml redhat-lsb wget
+
+Tarantula
+
+    # yum install dbus dbus-python
+
+https://github.com/prove/tarantula/blob/master/README.md
