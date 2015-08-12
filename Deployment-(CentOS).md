@@ -1,1 +1,1 @@
-    # yum install mc make gcc readline-devel zlib-devel openssl-devel libyaml redhat-lsb
+    # yum install mc make gcc readline-devel zlib-devel openssl-devel libyaml redhat-lsb wget
