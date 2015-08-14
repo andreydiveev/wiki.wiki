@@ -1,4 +1,4 @@
-    # yum install mc make gcc readline-devel zlib-devel openssl-devel libyaml redhat-lsb wget
+    # yum install mc make gcc readline-devel zlib-devel openssl-devel libyaml redhat-lsb wget telnet
 
 Tarantula
 
