@@ -142,7 +142,7 @@ cp /opt/redmine/config/database.yml.example /opt/redmine/config/database.yml
 mcedit /opt/redmine/config/database.yml
 </pre>
 
-_**+!!!крайне важны отступы - два пробела+**_
+_**!!!крайне важны отступы - два пробела**_
 <pre>
 production:
   adapter: mysql2
