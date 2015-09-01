@@ -188,7 +188,7 @@ bundle exec rails server webrick -e production -b 0.0.0.0
 
 заходим на сервер http://address:3000
 
-h2. Создание домена
+## Создание домена
 
 *создаём файл*
 <pre>
@@ -216,7 +216,7 @@ service apache2 restart
 </pre>
 
 
-h2. Настройка почты
+## Настройка почты
 
 Для  работы почты устанавливаем postfix и bsd-mailx (замена стандартному sendmail)
 <pre>
@@ -266,7 +266,7 @@ service apache2 restart
 
 Остальные настройки почты через админку(адрес отправки, шаблон письма). Там же можно отправить тестовое письмо - без наличия обратной зоны большая вероятность что письмо будет попадать в "Cпам"
 
-h2. Как ставить плагины 
+## Как ставить плагины 
 
 на примере https://bitbucket.org/bugzinga/redcase/downloads/redcase-1.0.zip
 заливаем плагин в _/opt/redmine/plugins_
@@ -287,7 +287,7 @@ rake redmine:plugins RAILS_ENV=production
 bundle exec rake redmine:plugins NAME=redсase RAILS_ENV=production
 </pre> 
 
-h2. Установка тем
+## Установка тем
 
 Самая годная тема
 
