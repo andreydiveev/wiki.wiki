@@ -2,7 +2,7 @@
 
 ## Установка пакетов
 
-*Пакеты для системы*
+**Пакеты для системы**
 <pre>
 apt-get install gcc build-essential zlib1g zlib1g-dev zlibc libzlib-ruby libssl-dev libyaml-dev libcurl4-openssl-dev apache2-mpm-prefork apache2-prefork-dev libapr1-dev libxslt-dev checkinstall git mc
 </pre>
