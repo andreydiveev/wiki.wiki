@@ -8,7 +8,7 @@ apt-get install gcc build-essential zlib1g zlib1g-dev zlibc libzlib-ruby libssl-
 </pre>
 
 
-*Качаем и ставим ruby* - используем checkinstall чтобы вставал в качестве пакета
+**Качаем и ставим ruby** - используем checkinstall чтобы вставал в качестве пакета
 
 <pre>
 cd ~
@@ -21,14 +21,14 @@ make && checkinstall --type=debian --install=yes --fstrans=no --pakdir='~'
 
 checkinstall спрашивает шаги - прожимаем enter по всем пунктам (по дефолту)
 
-*чекаем версию ruby*
+**чекаем версию ruby**
 
 <pre>
 root@debian:~/ruby-1.9.3-p547# ruby -v
 ruby 1.9.3p547 (2014-05-14 revision 45962) [x86_64-linux]
 </pre>
 
-*ставим поддержку ssl*
+**ставим поддержку ssl**
 
 
 <pre>
@@ -37,21 +37,21 @@ ruby extconf.rb
 make && checkinstall --type=debian --install=yes --fstrans=no --pakdir='~'
 </pre>
 
-*чекаем gem*
+**чекаем gem**
 
 <pre>
 root@debian:~/ruby-1.9.3-p547# gem -v
 1.8.23.2
 </pre>
 
-*Ставим  гемы*
+**Ставим  гемы**
 
 <pre>
 gem install rdoc
 gem install rails --no-ri --no-rdoc
 </pre>
 
-*Ставим passenger*
+**Ставим passenger**
 
 <pre>
 gem install passenger
@@ -89,17 +89,17 @@ LoadModule passenger_module /usr/local/lib/ruby/gems/1.9.1/gems/passenger-5.0.16
    </IfModule>
 </pre>
 
-*включаем модуль*
+**включаем модуль**
 <pre>
 a2enmod passenger
 service apache2 restart
 
 </pre>
 
-*качаем нужный redmine* на http://www.redmine.org/projects/redmine/wiki/Download
+**качаем нужный redmine** на http://www.redmine.org/projects/redmine/wiki/Download
 я взял свежий http://www.redmine.org/releases/redmine-3.1.0.tar.gz
 
-*распаковываем*
+**распаковываем**
 <pre>
 cd ~
 wget http://www.redmine.org/releases/redmine-3.1.0.tar.gz
@@ -108,7 +108,7 @@ tar -xvf redmine-3.1.0.tar.gz -C /opt/
 mv /opt/redmine-* /opt/redmine
 </pre>
 
-*ставим ещё пакеты + сам redmine*
+**ставим ещё пакеты + сам redmine**
 
 <pre>
 gem install bundler mysql2
@@ -117,14 +117,14 @@ cd /opt/redmine
 bundle install --without postgresql
 </pre>
 
-*ставим mysql-server*
+**ставим mysql-server**
 при установке задаём пароль root для mysql
 
 <pre>
 apt-get install mysql-server
 </pre>
 
-*создаём базу*
+**создаём базу**
 <pre>
 # mysql -u root -p
 </pre>
@@ -135,13 +135,13 @@ grant all privileges on redmine.* to 'redmine'@'localhost';
 flush privileges;\q
 </code></pre>
 
-*Настраиваем connection* 
+**Настраиваем connection** 
 <pre>
 cp /opt/redmine/config/database.yml.example /opt/redmine/config/database.yml
 mcedit /opt/redmine/config/database.yml
 </pre>
 
-_*+!!!крайне важны отступы - два пробела+*_
+_**+!!!крайне важны отступы - два пробела+**_
 <pre>
 production:
   adapter: mysql2
@@ -152,18 +152,18 @@ production:
   encoding: utf8
 </pre>
 
-*делаем токен*
+**делаем токен**
 <pre>
 rake generate_secret_token
 </pre>
 
-*создаём таблицы* - не забываем передавать окружение в переменной
+**создаём таблицы** - не забываем передавать окружение в переменной
 <pre>
 RAILS_ENV=production rake db:migrate
 </pre>
 
 
-*необходимые каталоги с правами*
+**необходимые каталоги с правами**
 
 <pre>
 cd /opt/redmine
@@ -190,7 +190,7 @@ bundle exec rails server webrick -e production -b 0.0.0.0
 
 ## Создание домена
 
-*создаём файл*
+**создаём файл**
 <pre>
 mcedit /etc/apache2/sites-available/redmine.conf
 </pre>
@@ -208,7 +208,7 @@ mcedit /etc/apache2/sites-available/redmine.conf
 </pre>
 
 
-*включаем шаблон*
+**включаем шаблон**
 
 <pre>
 a2ensite redmine.conf
@@ -225,7 +225,7 @@ apt-get install postfix bsd-mailx
 _при установке выбрать "интернет-сайт"
 почтовое имя redmine.testdomain.ru_
 
-*закрываем 25 порт снаружи*
+**закрываем 25 порт снаружи**
 <pre>
 postconf -e "inet_interfaces = loopback-only"
 service postfix reload
@@ -236,12 +236,12 @@ service postfix reload
 cp /opt/redmine/config/configuration.yml.example /opt/redmine/config/configuration.yml
 </pre>
 
-*Добавляем в файл _configuration.yml_ содержимое ниже после директивы default:*
+**Добавляем в файл _configuration.yml_ содержимое ниже после директивы default:**
 <pre>
 mcedit /opt/redmine/config/configuration.yml
 </pre>
 
-+*_тут главное не нарушать отступы и не ставить табы - отступ каждой подсекции строго два пробела - иначе можно потерять несколько часов на дебаге ))_*
++**_тут главное не нарушать отступы и не ставить табы - отступ каждой подсекции строго два пробела - иначе можно потерять несколько часов на дебаге ))_**
 +
 
 должно получится
@@ -297,4 +297,4 @@ git clone git://github.com/pixel-cookers/redmine-theme.git
 service apache2 restart
 </pre>
 Дальше тему выбираем в админке
-+*Для тем и плагинов обязательно смотреть совместимость версий (2.x.x 3.x.x)*+
++**Для тем и плагинов обязательно смотреть совместимость версий (2.x.x 3.x.x)**+
