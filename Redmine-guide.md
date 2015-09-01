@@ -135,8 +135,9 @@ grant all privileges on redmine.* to 'redmine'@'localhost';
 flush privileges;\q
 </code></pre>
 
-<pre>
 **Настраиваем connection** 
+
+<pre>
 cp /opt/redmine/config/database.yml.example /opt/redmine/config/database.yml
 mcedit /opt/redmine/config/database.yml
 </pre>
