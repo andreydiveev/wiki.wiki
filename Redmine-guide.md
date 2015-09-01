@@ -57,7 +57,7 @@ gem install rails --no-ri --no-rdoc
 gem install passenger
 passenger-install-apache2-module
 </pre>
-_(жмём еnter -выбираем ruby)_
+__(жмём еnter -выбираем ruby)__
 
 по окончанию обычно выдаёт сообщение
 <pre>
