@@ -24,16 +24,6 @@ Initial /etc/apt/sources.list
     # mkdir /var/www
     # ln -s /usr/share/phpmyadmin/ /var/www/phpmyadmin
 
-********************************
-
-GitHub
-
-    # cd /var/www && mkdir social social/project && cd social
-    # git clone https://github.com:yiisoft/yii.git yii
-    # cd project
-    # git init
-    # git remote add origin git@github.com:andreydiveev/meet2.me.git
-    # git pull -u origin master
 
 ********************************
 
