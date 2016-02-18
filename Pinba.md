@@ -51,6 +51,10 @@ Intaro Pinboard:
         name: pinba
         user: pinba
         pass: password
+
+DB Migration:
+
+    # ./console migrations:migrate
     
 Link:
 
