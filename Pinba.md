@@ -40,6 +40,8 @@ Intaro Pinboard:
 
     # cd ../
     # curl -sS https://getcomposer.org/installer | php
+    # cd /var/www/
+    # git clone git://github.com/intaro/pinboard.git
     
 Link:
 
