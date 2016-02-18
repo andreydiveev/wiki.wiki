@@ -31,6 +31,10 @@ pinba.conf
     pinba_stats_history = 900
     pinba_temp_pool_size = 10000
     pinba_request_pool_size = 10000
+
+Restarting MySQL:
+
+    # service mysql restart
     
 Link:
 
