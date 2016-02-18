@@ -23,6 +23,7 @@
     # touch /etc/mysql/conf.d/pinba.cnf
 
 pinba.conf
+
     pinba_port = 30002
     pinba_address = 127.0.0.1
     pinba_stats_gathering_period = 10000
