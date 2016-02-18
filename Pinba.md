@@ -47,10 +47,10 @@ Intaro Pinboard:
 /var/www/pinboard/config/parameters.yml
 
     db:
-    host: 127.0.0.1
-    name: pinba
-    user: pinba
-    pass: password
+        host: 127.0.0.1
+        name: pinba
+        user: pinba
+        pass: password
     
 Link:
 
