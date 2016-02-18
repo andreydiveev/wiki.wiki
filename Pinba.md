@@ -59,7 +59,24 @@ Intaro Pinboard:
         host: 127.0.0.1
         name: pinba
         user: pinba
-        pass: password
+        pass: Hkx77jg8563t6zGw6J5
+    base_url: /
+    logging:
+        long_request_time:
+            global: !!float 1
+        heavy_request:
+            global: 30000
+        heavy_cpu_request:
+            global: 1
+    locale: en
+    #cache: apc
+    cache: array
+    records_lifetime: P1M
+    aggregation_period: PT15M
+    pagination:
+        row_per_page: 50
+    secure:
+        enable: false
 
 /etc/nginx/sites-available/pinboard.conf
 
