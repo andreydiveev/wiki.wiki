@@ -52,10 +52,10 @@ Intaro Pinboard:
         user: pinba
         pass: password
 
- 
+Next:
 
     # ./console migrations:migrate
-
+    # ./console register-crontab
 
     
 Link:
