@@ -20,4 +20,14 @@
     # mysql --user=root -p 'pinba' < 'default_tables.sql'
     # mysql --user=root -p --execute="grant all on pinba.* to pinba@localhost identified by 'password'" -p
 
+    # touch /etc/mysql/conf.d/pinba.cnf
+
+pinba.conf
+    pinba_port = 30002
+    pinba_address = 127.0.0.1
+    pinba_stats_gathering_period = 10000
+    pinba_stats_history = 900
+    pinba_temp_pool_size = 10000
+    pinba_request_pool_size = 10000
+    
     https://prudnitskiy.pro/2015/11/26/pinba/
