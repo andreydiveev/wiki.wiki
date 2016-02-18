@@ -43,6 +43,9 @@ Intaro Pinboard:
     # cd /var/www/
     # git clone git://github.com/intaro/pinboard.git
     # php ~/composer.phar install
+    # ./console migrations:migrate
+    # ./console register-crontab
+    # mcedit /etc/nginx/sites-available/pinboard.conf
 
 /var/www/pinboard/config/parameters.yml
 
@@ -52,13 +55,7 @@ Intaro Pinboard:
         user: pinba
         pass: password
 
-Next:
-
-    # ./console migrations:migrate
-    # ./console register-crontab
-    # mcedit /etc/nginx/sites-available/pinboard
-
-Nginx. Pinboard config
+pinboard.conf
 
     server {
         listen 80;
