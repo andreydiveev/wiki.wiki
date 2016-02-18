@@ -38,10 +38,19 @@ Restarting MySQL:
 
 Intaro Pinboard:
 
-    # cd ../
+    # cd ~/
     # curl -sS https://getcomposer.org/installer | php
     # cd /var/www/
     # git clone git://github.com/intaro/pinboard.git
+    # php ~/composer.phar install
+
+/var/www/pinboard/config/parameters.yml
+
+    db:
+    host: 127.0.0.1
+    name: pinba
+    user: pinba
+    pass: password
     
 Link:
 
