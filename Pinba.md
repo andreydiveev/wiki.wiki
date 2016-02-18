@@ -40,13 +40,17 @@ Intaro Pinboard:
 
     # cd ~/
     # curl -sS https://getcomposer.org/installer | php
+
     # cd /var/www/
     # git clone git://github.com/intaro/pinboard.git
     # php ~/composer.phar install
+
     # ./console migrations:migrate
     # ./console register-crontab
+
     # mcedit /etc/nginx/sites-available/pinboard.conf
     # ln -s /etc/nginx/sites-available/pinboard.conf /etc/nginx/sites-enabled/pinboard.conf
+
     # service nginx restart
 
 /var/www/pinboard/config/parameters.yml
