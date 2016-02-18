@@ -46,6 +46,7 @@ Intaro Pinboard:
     # ./console migrations:migrate
     # ./console register-crontab
     # mcedit /etc/nginx/sites-available/pinboard.conf
+    # ln -s /etc/nginx/sites-available/pinboard.conf /etc/nginx/sites-enabled/pinboard.conf
 
 /var/www/pinboard/config/parameters.yml
 
