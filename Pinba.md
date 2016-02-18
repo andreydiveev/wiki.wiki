@@ -55,7 +55,7 @@ Intaro Pinboard:
         user: pinba
         pass: password
 
-pinboard.conf
+/etc/nginx/sites-available/pinboard.conf
 
     server {
         listen 80;
