@@ -6,6 +6,7 @@
     # make
     # make install
 
+    # cd ../
     # git clone 'https://github.com/tony2001/pinba_engine'
     # cd pinba_engine/
     # ./buildconf.sh
