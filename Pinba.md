@@ -15,4 +15,6 @@
     # make
     # make install
 
+    # mysql --execute="INSTALL PLUGIN pinba SONAME 'libpinba_engine.so';" --user=root -p
+
     https://prudnitskiy.pro/2015/11/26/pinba/
