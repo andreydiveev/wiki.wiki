@@ -47,6 +47,7 @@ Intaro Pinboard:
     # ./console register-crontab
     # mcedit /etc/nginx/sites-available/pinboard.conf
     # ln -s /etc/nginx/sites-available/pinboard.conf /etc/nginx/sites-enabled/pinboard.conf
+    # service nginx restart
 
 /var/www/pinboard/config/parameters.yml
 
