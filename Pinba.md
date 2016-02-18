@@ -52,7 +52,7 @@ Intaro Pinboard:
         user: pinba
         pass: password
 
-///
+ 
 
     # ./console migrations:migrate
 
