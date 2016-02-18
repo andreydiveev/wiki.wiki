@@ -56,6 +56,39 @@ Next:
 
     # ./console migrations:migrate
     # ./console register-crontab
+    # mcedit /etc/nginx/sites-available/pinboard
+
+Nginx. Pinboard config
+
+    server {
+        listen 80;
+        server_name pinba.ourdomian;
+        access_log /var/log/nginx/pinba.access.log;
+        error_log /var/log/nginx/pinba.error.log;
+        root /var/www/pinboard/web;
+    
+        location = / {
+            try_files @site @site;
+        }
+    
+        location / {
+            try_files $uri $uri/ @site;
+        }
+    
+        location ~ \.php$ {
+           return 404;
+        }
+    
+        location @site {
+            fastcgi_pass unix:///var/run/php5-fpm.sock;
+            include fastcgi_params;
+            fastcgi_param  SCRIPT_FILENAME $document_root/index.php;
+        }
+    
+        location ~ /\.(ht|svn|git) {
+            deny  all;
+        }
+    }
 
     
 Link:
