@@ -17,5 +17,6 @@
 
     # mysql --execute="INSTALL PLUGIN pinba SONAME 'libpinba_engine.so';" --user=root -p
     # mysql --execute="CREATE DATABASE pinba DEFAULT CHARACTER SET utf8 DEFAULT COLLATE utf8_unicode_ci;" --user=root -p
+    # mysql --user=root -p 'pinba' < 'default_tables.sql'
 
     https://prudnitskiy.pro/2015/11/26/pinba/
