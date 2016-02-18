@@ -1,0 +1,16 @@
+# apt-get source mysql-server-5.5
+# cd mysql-5.5-5.5.47/
+# cmake .
+# make
+# make install
+
+# git clone 'https://github.com/tony2001/pinba_engine'
+# cd pinba_engine/
+# ./buildconf.sh
+
+
+# ./configure --with-mysql='/var/tmp/mysql-5.5-5.5.47' --with-judy --with-event --libdir='/usr/lib/mysql/plugin/'
+# make
+# make install
+
+https://prudnitskiy.pro/2015/11/26/pinba/
