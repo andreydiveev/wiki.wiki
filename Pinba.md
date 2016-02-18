@@ -21,6 +21,7 @@
     # mysql --user=root -p --execute="grant all on pinba.* to pinba@localhost identified by 'password'" -p
 
     # touch /etc/mysql/conf.d/pinba.cnf
+    # mcedit /etc/mysql/conf.d/pinba.cnf
 
 pinba.conf
 
