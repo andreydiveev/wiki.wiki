@@ -59,7 +59,7 @@ Intaro Pinboard:
         host: 127.0.0.1
         name: pinba
         user: pinba
-        pass: Hkx77jg8563t6zGw6J5
+        pass: password
     base_url: /
     logging:
         long_request_time:
