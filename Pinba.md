@@ -1,4 +1,4 @@
-    # apt-get install cmake libncurses5-dev libevent-dev
+    # apt-get install cmake libncurses5-dev libevent-dev libjudy-dev
 
     # apt-get source mysql-server-5.5
     # cd mysql-5.5-5.5.47/
