@@ -1,8 +1,8 @@
-# apt-get source mysql-server-5.5
-# cd mysql-5.5-5.5.47/
-# cmake .
-# make
-# make install
+    # apt-get source mysql-server-5.5
+    # cd mysql-5.5-5.5.47/
+    # cmake .
+    # make
+    # make install
 
 # git clone 'https://github.com/tony2001/pinba_engine'
 # cd pinba_engine/
