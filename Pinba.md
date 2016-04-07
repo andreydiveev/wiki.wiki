@@ -49,6 +49,7 @@ Intaro Pinboard:
 
     # cd /var/www/
     # git clone git://github.com/intaro/pinboard.git
+    # cd pinboard/
     # php ~/composer.phar install
 
     # ./console migrations:migrate
