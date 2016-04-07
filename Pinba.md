@@ -13,7 +13,7 @@
     # cd pinba_engine/
     # ./buildconf.sh
 
-    # cd../
+    # cd ../
     # cp -R mysql-5.5-5.5.47/ /var/tmp/mysql-5.5-5.5.47
     # cd pinba_engine/
 
