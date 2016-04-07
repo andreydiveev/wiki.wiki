@@ -1,4 +1,6 @@
-    # apt-get install cmake libncurses5-dev libevent-dev libjudy-dev curl libcurl3 libcurl3-dev php5-curl dpkg-dev git autoconf libtoolize build-essential libtool mc
+    # apt-get install cmake libncurses5-dev libevent-dev libjudy-dev curl libcurl3 libcurl3-dev php5-curl dpkg-dev git mc
+
+    # locale-gen
 
     # apt-get source mysql-server-5.5
     # cd mysql-5.5-5.5.47/
