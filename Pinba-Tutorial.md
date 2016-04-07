@@ -23,9 +23,7 @@
     # command mysql --execute="INSTALL PLUGIN pinba SONAME 'libpinba_engine.so';" --user=root -p
     # command mysql --execute="CREATE DATABASE pinba DEFAULT CHARACTER SET utf8 DEFAULT COLLATE utf8_unicode_ci;" --user=root -p
     # command mysql -p --user=root 'pinba' < '/tmp/pinba_engine/default_tables.sql'
-    # command wget 'https://raw.github.com/biapy/howto.biapy.com/master/mysql/pinba.cnf' \
-  --quiet --no-check-certificate --output-document='/etc/mysql/conf.d/pinba.cnf'
-/etc/init.d/mysql restart
+    # command wget 'https://raw.github.com/biapy/howto.biapy.com/master/mysql/pinba.cnf' --quiet --no-check-certificate --output-document='/etc/mysql/conf.d/pinba.cnf' /etc/init.d/mysql restart
     # command mcedit '/etc/mysql/conf.d/pinba.cnf'
     # cd ~/
     # curl -sS https://getcomposer.org/installer | php
