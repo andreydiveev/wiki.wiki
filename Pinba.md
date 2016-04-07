@@ -1,4 +1,4 @@
-    # apt-get install cmake libncurses5-dev libevent-dev libjudy-dev curl libcurl3 libcurl3-dev php5-curl dpkg-dev git mc
+    # apt-get install cmake libncurses5-dev libevent-dev libjudy-dev curl libcurl3 libcurl3-dev php5-curl dpkg-dev git mc automake
 
     # locale-gen
 
