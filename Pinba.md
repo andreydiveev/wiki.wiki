@@ -11,6 +11,10 @@
     # cd pinba_engine/
     # ./buildconf.sh
 
+    # cd../
+    # cp -R mysql-5.5-5.5.47/ /var/tmp/mysql-5.5-5.5.47
+    # cd pinba_engine/
+
     # ./configure --with-mysql='/var/tmp/mysql-5.5-5.5.47' --with-judy --with-event --libdir='/usr/lib/mysql/plugin/'
     # make
     # make install
