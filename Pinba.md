@@ -120,3 +120,4 @@ Intaro Pinboard:
 Link:
 
     https://prudnitskiy.pro/2015/11/26/pinba/
+    https://howto.biapy.com/en/debian-gnu-linux/servers/mysql/install-pinba-mysql-engine-on-debian
