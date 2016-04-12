@@ -41,5 +41,5 @@
     # ln -s /etc/nginx/sites-available/pinboard.conf /etc/nginx/sites-enabled/pinboard.conf
     # rm /etc/nginx/sites-enabled/default
     # service nginx restart
-    # mcedit /var/www/pinboard/config/parameters.yml
+    # sed -i "s/cache: apc/cache: array/g" /var/www/pinboard/config/parameters.ym
     # ./console aggregate
