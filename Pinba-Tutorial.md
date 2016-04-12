@@ -26,7 +26,9 @@
     # command mysql -p --user=root 'pinba' < '/tmp/pinba_engine/default_tables.sql'
     # command wget 'https://raw.github.com/biapy/howto.biapy.com/master/mysql/pinba.cnf' --quiet --no-check-certificate --output-document='/etc/mysql/conf.d/pinba.cnf' /etc/init.d/mysql restart
     # CURRENT_IPV4=$(/sbin/ifconfig eth0 | grep 'inet addr:' | cut -d: -f2 | awk '{print $1}')
+    # sed -i "s/pinba_address = 127.0.0.1/pinba_address = $CURRENT_IPV4/g" /etc/mysql/conf.d/pinba.cnf
     # command mcedit '/etc/mysql/conf.d/pinba.cnf'
+    # service mysql restart
     # cd ~/
     # curl -sS https://getcomposer.org/installer | php
     # cd /var/www/
