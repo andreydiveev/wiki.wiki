@@ -1,4 +1,5 @@
     # apt-get install cmake libncurses5-dev libevent-dev libjudy-dev curl libcurl3 libcurl3-dev php5-curl dpkg-dev mc git automake libtool libmysqlclient-dev build-essential protobuf-compiler libmysqlclient-dev libjudydebian1 libevent-dev libjudy-dev git libevent-2.0-5 libtool libevent-core-2.0-5 libevent-extra-2.0-5 libevent-openssl-2.0-5 libevent-pthreads-2.0-5 libprotobuf-dev php5-mysql nginx php5-fpm php5-pinba
+    # apt-get install mysql-server
     # command git clone 'https://github.com/tony2001/pinba_engine' '/tmp/pinba_engine'
     # command pushd '/tmp'
     # command apt-get source mysql-server
