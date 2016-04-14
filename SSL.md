@@ -1,10 +1,22 @@
+Creating a private key:
+
+    # openssl genrsa -des3 -out private.key 2048
+
+Creating .csr request file from a private key:
+
+    # openssl req -new -key private.key -out protoplan.pro.csr
+
+Show info of a .csr request file:
+
+    # openssl req -noout -text -in protoplan.pro.csr
+
 Removing passphrase from private key:
 
     # openssl rsa -in server.key -out nopassword.key
 
 Structure of .pem
 
-*Note: the addition of a key in a file does not necessarily.
+*Note: adding a key in a file does not necessarily.
 
     -----BEGIN RSA PRIVATE KEY----- 
     (Your Private Key: your_domain_name.key) 
@@ -23,6 +35,8 @@ Creating .pem
 
     # cat sitename_com.crt intermediate_pem_thawte_sslwebserver_ev_1.crt root_pem_thawte_sslwebserver_ev_1.crt > sitename.com.pem
     # chmod 644 sitename.com.pem
+
+The 
 
 Verify certificate
 
