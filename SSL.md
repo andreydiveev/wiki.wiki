@@ -13,3 +13,7 @@ Verify certificate
 Verify intermediate certificate
 
     # openssl x509 -noout -text -in intermediate_pem_thawte_sslwebserver_ev_1.crt
+
+Verify root and intermediate certificates
+
+    # openssl verify -CAfile root_pem_thawte_sslwebserver_ev_1.crt  intermediate_pem_thawte_sslwebserver_ev_1.crt
