@@ -13,6 +13,9 @@ Structure of .pem
     -----BEGIN CERTIFICATE----- 
     (Your Intermediate certificate: certChainCA.crt) 
     -----END CERTIFICATE----- 
+    -----BEGIN CERTIFICATE----- 
+    (Your Root certificate: root.crt) 
+    -----END CERTIFICATE----- 
 
 Creating .pem
 
