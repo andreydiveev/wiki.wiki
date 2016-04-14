@@ -6,6 +6,10 @@ Creating .pem
 
     # cat sitename_com.crt intermediate_pem_thawte_sslwebserver_ev_1.crt root_pem_thawte_sslwebserver_ev_1.crt > sitename.com.pem
 
-Verify .pem
+Verify certificate
 
     # openssl verify sitename.com.pem
+
+Verify intermediate certificate
+
+    # openssl x509 -noout -text -in intermediate_pem_thawte_sslwebserver_ev_1.crt
