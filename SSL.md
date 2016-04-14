@@ -5,6 +5,7 @@ Removing passphrase from private key:
 Creating .pem
 
     # cat sitename_com.crt intermediate_pem_thawte_sslwebserver_ev_1.crt root_pem_thawte_sslwebserver_ev_1.crt > sitename.com.pem
+    # chmod 644 sitename.com.pem
 
 Verify certificate
 
