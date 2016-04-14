@@ -2,6 +2,18 @@ Removing passphrase from private key:
 
     # openssl rsa -in server.key -out nopassword.key
 
+Structure of .pem
+
+    -----BEGIN RSA PRIVATE KEY----- 
+    (Your Private Key: your_domain_name.key) 
+    -----END RSA PRIVATE KEY-----
+    -----BEGIN CERTIFICATE----- 
+    (Your Primary SSL certificate: your_domain_name.crt) 
+    -----END CERTIFICATE----- 
+    -----BEGIN CERTIFICATE----- 
+    (Your Intermediate certificate: certChainCA.crt) 
+    -----END CERTIFICATE----- 
+
 Creating .pem
 
     # cat sitename_com.crt intermediate_pem_thawte_sslwebserver_ev_1.crt root_pem_thawte_sslwebserver_ev_1.crt > sitename.com.pem
