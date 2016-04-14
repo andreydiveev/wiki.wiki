@@ -4,6 +4,8 @@ Removing passphrase from private key:
 
 Structure of .pem
 
+*Note: the addition of a key in a file does not necessarily.
+
     -----BEGIN RSA PRIVATE KEY----- 
     (Your Private Key: your_domain_name.key) 
     -----END RSA PRIVATE KEY-----
@@ -18,7 +20,6 @@ Structure of .pem
     -----END CERTIFICATE----- 
 
 Creating .pem
-*Note: the addition of a key in a file does not necessarily.
 
     # cat sitename_com.crt intermediate_pem_thawte_sslwebserver_ev_1.crt root_pem_thawte_sslwebserver_ev_1.crt > sitename.com.pem
     # chmod 644 sitename.com.pem
