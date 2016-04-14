@@ -61,6 +61,7 @@ Configuring nginx virtual host:
         ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
         ssl_ciphers "ALL:EECDH+aRSA+AESGCM:EDH+aRSA+AESGCM:EECDH+aRSA+AES:EDH+aRSA+AES";
         ssl_prefer_server_ciphers on;
+
     }
 
 
