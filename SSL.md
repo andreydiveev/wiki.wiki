@@ -36,7 +36,33 @@ Creating .pem
     # cat sitename_com.crt intermediate_pem_thawte_sslwebserver_ev_1.crt root_pem_thawte_sslwebserver_ev_1.crt > sitename.com.pem
     # chmod 644 sitename.com.pem
 
-The 
+Adding .pem:
+
+    # cp sitename.com.pem /etc/ssl/certs/sitename.com.pem
+
+Adding a private key:
+
+    # cp private.key /etc/ssl/private/private.key
+
+Configuring nginx virtual host:
+
+    server {
+
+        listen 443 ssl;
+
+        if ($scheme = http) {
+            return 301 https://$server_name$request_uri;
+        }
+
+        ssl on;
+        ssl_certificate /etc/ssl/certs/sitename.com.pem;
+        ssl_certificate_key /etc/ssl/private/private.key;
+        ssl_session_timeout 5m;
+        ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
+        ssl_ciphers "ALL:EECDH+aRSA+AESGCM:EDH+aRSA+AESGCM:EECDH+aRSA+AES:EDH+aRSA+AES";
+        ssl_prefer_server_ciphers on;
+    }
+
 
 Verify certificate
 
