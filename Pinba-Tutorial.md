@@ -7,17 +7,10 @@
     # MYSQL_SOURCES="$(command find '/tmp' -maxdepth 1 -type d -name 'mysql-*')"
     # command cp '/usr/include/mysql/mysql_version.h' "${MYSQL_SOURCES}/include"
     # command cp '/usr/include/mysql/my_config.h' "${MYSQL_SOURCES}/include"
-    # OPTIONS="$(VISUAL="$(command which 'cat')" command mysqlbug \
-    | command grep 'Configured with' \
-    | command sed -e 's/.*configure -v //')"
+    # OPTIONS="$(VISUAL="$(command which 'cat')" command mysqlbug | command grep 'Configured with' | command sed -e 's/.*configure -v //')"
     # command pushd '/tmp/pinba_engine'
     # ./buildconf.sh
-    # command bash -c "./configure ${OPTIONS} \
-    --with-mysql='${MYSQL_SOURCES}' \
-    --with-judy \
-    --with-protobuf \
-    --with-event \
-    --libdir='/usr/lib/mysql/plugin/'"
+    # command bash -c "./configure ${OPTIONS} --with-mysql='${MYSQL_SOURCES}' --with-judy --with-protobuf --with-event --libdir='/usr/lib/mysql/plugin/'"
     # command make
     # command make install
     # command popd
