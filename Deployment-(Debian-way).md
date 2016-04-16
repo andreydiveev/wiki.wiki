@@ -71,6 +71,8 @@ for Jessie:
     Server=10.0.0.5
     ServerActive=10.0.0.5
 
+    # service zabbix-server start
+
     # ln -s /usr/share/zabbix/ /var/www/zabbix
 
 ******************************************
