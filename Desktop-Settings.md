@@ -1,3 +1,7 @@
+Print all evn vars:
+
+    # printenv
+
 Locales:
 
     # dpkg-reconfigure -plow locales
