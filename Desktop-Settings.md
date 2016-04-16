@@ -1,3 +1,8 @@
+Locales:
+
+    # dpkg-reconfigure -plow locales
+    # locales-gen
+
 Add user to sudoers (/etc/sudoers):
 
     # Allow members of group sudo to execute any command
