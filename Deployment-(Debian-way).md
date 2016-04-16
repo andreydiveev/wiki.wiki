@@ -75,9 +75,15 @@ for Jessie:
 
     # ln -s /usr/share/zabbix/ /var/www/zabbix
 
-    CREATE DATABASE `zabbix` /*!40100 COLLATE 'utf32_general_ci' */
-    CREATE USER 'zabbix'@"%" IDENTIFIED BY 'password';
-    FLUSH PRIVILEGES;
+    # mysql -uroot -p
+    create database zabbix character set utf8 collate utf8_bin;
+    grant all privileges on zabbix.* to zabbix@"%" identified by 'password';
+    \q
+
+    # apt-get source zabbix-server-mysql
+    # cd zabbix-*
+    # cd database/mysql
+    # mysql -uzabbix -p zabbix < schema.sql
 
 ******************************************
 
