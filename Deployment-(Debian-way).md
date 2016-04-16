@@ -75,6 +75,10 @@ for Jessie:
 
     # ln -s /usr/share/zabbix/ /var/www/zabbix
 
+    CREATE DATABASE `zabbix` /*!40100 COLLATE 'utf32_general_ci' */
+    CREATE USER 'zabbix'@"%" IDENTIFIED BY 'password';
+    FLUSH PRIVILEGES;
+
 ******************************************
 
 RedMine
