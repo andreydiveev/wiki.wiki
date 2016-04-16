@@ -57,7 +57,7 @@ Zabbix 2.2 for Debian 7:
     # wget http://repo.zabbix.com/zabbix/2.2/debian/pool/main/z/zabbix-release/zabbix-release_2.2-1+wheezy_all.deb
     # dpkg -i zabbix-release_2.2-1+wheezy_all.deb
     # apt-get update
-    # apt-get install zabbix-server-mysql zabbix-frontend-php zabbix-agent
+    # apt-get install snmpd snmptt zabbix-server-mysql zabbix-frontend-php zabbix-agent
     
     # mcedit /etc/zabbix/zabbix_agentd.conf
     Server=10.0.0.5
