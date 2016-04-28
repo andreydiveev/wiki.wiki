@@ -4,7 +4,7 @@ Create archive:
 
 Extract archive:
 
-    # tar -zxvf dirname.tar.gz dirname/
+    # tar -zxvf dirname.tar.gz
 
 Print all evn vars:
 
