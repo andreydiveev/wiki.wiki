@@ -1,3 +1,7 @@
+iptables list all:
+
+    # iptables -vnL
+
 Create archive:
 
     # tar -zcvf dirname.tar.gz dirname/
