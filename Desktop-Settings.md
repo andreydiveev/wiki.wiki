@@ -1,3 +1,11 @@
+Create archive:
+
+    # tar -zcvf dirname.tar.gz dirname/
+
+Extract archive:
+
+    # tar -zxvf dirname.tar.gz dirname/
+
 Print all evn vars:
 
     # printenv
