@@ -22,6 +22,7 @@ Get serve
     $ cat /etc/shells   # see if `git-shell` is already in there.  If not...
     $ which git-shell   # make sure git-shell is installed on your system.
     $ sudo mcedit /etc/shells  # and add the path to git-shell from last command
+    $ chsh git
 
     $ git remote add origin git@gitserver:/opt/git/project.git
 
