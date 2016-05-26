@@ -1,3 +1,43 @@
+Git pre-receive hook:
+
+    #!/bin/sh
+    
+    TMP_DIR=$(mktemp -d --tmpdir proto-pre-receive-hook.XXXXXXXX)
+    mkdir "$TMP_DIR/source"
+    
+    ERRORS=""
+    FAIL=0
+    
+    FILE=""
+    
+    while read oldrev newrev ref;
+    do
+        list=$(git diff-tree --name-only -r $oldrev..$newrev | grep -e '.php' -e '.phtml')
+        for file in ${list}; do
+    
+            FILE="$TMP_DIR/source/$file"
+    
+            echo $FILE
+    
+            mkdir -p $(dirname $FILE)
+            git show ${newrev}:${file} > $FILE
+    
+            cat $FILE | grep -n "tbl_" | while read -r line;do
+                echo "\n[Reflected]\n"$FILE"\n"$line;
+                FAIL=1
+            done
+    
+        done
+    done
+    
+    
+    rm -rf $TMP_DIR
+    
+    echo "$ERRORS"
+    
+    exit $FAIL
+
+
 Git notes:
 
 
