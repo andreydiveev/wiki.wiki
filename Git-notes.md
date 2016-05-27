@@ -1,3 +1,38 @@
+Git pre-commit hook:
+
+    #!/bin/sh
+    # Redirect output to stderr.
+    exec 1>&2
+    # enable user input
+    exec < /dev/tty
+    
+    FAIL=0
+    FILE=""
+    
+    # stolen from template file
+    if git rev-parse --verify HEAD 1> /dev/null 2>&1;
+    then
+        against=HEAD
+    else
+        # Initial commit: diff against an empty tree object
+        against=4b825dc642cb6eb9a060e54bf8d69288fbee4904
+    fi
+    
+    # this is the magic: 
+    # retrieve all files in staging area that are added, modified or renamed
+    # but no deletions etc
+    FILES=$(git diff-index --name-only --cached --relative=migrations/ --diff-filter=ACMR $against -- )
+    
+    for file in $FILES; do
+        bugs=$(cat "migrations/"$file | grep -n "tbl_")
+        for bugline in $bugs; do
+            echo "[Reflected] $file\n$bugline\n";
+            FAIL=1
+        done
+    done
+    
+    exit $FAIL
+
 Git pre-receive hook:
 
     #!/bin/sh
