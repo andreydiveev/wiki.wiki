@@ -43,7 +43,7 @@ Requests per sec
       exit;
     }
     
-    $db = new PDO("mysql:dbname=pinba;host=localhost", 'root', 'S5PqOrK0GXBRj2JQsBlv');
+    $db = new PDO("mysql:dbname=pinba;host=localhost", 'user', 'password');
     $db->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
     
     $r = $db->query("
