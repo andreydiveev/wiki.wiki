@@ -89,3 +89,35 @@ Memory peak usage
     echo "mem_peak_usage_95.value {$req['mem_peak_usage_95']}\n";
     echo "mem_peak_usage_99.value {$req['mem_peak_usage_99']}\n";
     echo "mem_peak_usage_100.value {$req['mem_peak_usage_100']}\n";
+
+CPU peak usage
+
+    #!/usr/bin/php -q
+    <?php
+    
+    if (@$argv[1] == 'config') {
+      echo "graph_category pinba\n";
+      echo "graph_vlabel %\n";
+      echo "graph_title CPU peak usage\n";
+      echo "cpu_peak_usage_90.label 90th percentile of CPU peak usage\n";
+      echo "cpu_peak_usage_95.label 95th percentile of CPU peak usage\n";
+      echo "cpu_peak_usage_99.label 99th percentile of CPU peak usage\n";
+      echo "cpu_peak_usage_100.label Max CPU peak usage\n";
+      exit;
+    }
+    
+    $db = new PDO("mysql:dbname=pinba;host=localhost", 'user', 'password');
+    $db->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+    
+    $r = $db->query("
+        SELECT cpu_peak_usage_90, cpu_peak_usage_95, cpu_peak_usage_99, cpu_peak_usage_100
+        FROM pinba.ipm_report_2_by_hostname_and_server report
+        WHERE report.server_name = 'site.com'
+        ORDER BY report.created_at DESC
+        LIMIT 1;
+    ");
+    $req = $r->fetch();
+    echo "cpu_peak_usage_90.value {$req['cpu_peak_usage_90']}\n";
+    echo "cpu_peak_usage_95.value {$req['cpu_peak_usage_95']}\n";
+    echo "cpu_peak_usage_99.value {$req['cpu_peak_usage_99']}\n";
+    echo "cpu_peak_usage_100.value {$req['cpu_peak_usage_100']}\n";
