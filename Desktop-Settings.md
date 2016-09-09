@@ -1,3 +1,16 @@
+/etc/network/interfaces
+
+    # The loopback network interface
+    auto lo
+    iface lo inet loopback
+    
+    # The primary network interface
+    allow-hotplug eth0
+    iface eth0 inet static
+            address 100.100.100.101/29
+            gateway 100.100.100.100
+            dns-nameservers 100.100.100.102 100.100.100.103 100.100.100.104
+
 iptables list all:
 
     # iptables -vnL
