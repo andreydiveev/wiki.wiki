@@ -1,11 +1,12 @@
 
     # composer require coldwinds/torrent-rw
 
-    include 'ПУТЬ-ДО-ФАЙЛА/Torrent.php';
-    $file = 'ПУТЬ-ДО-ФАЙЛА-КОТОРЫЙ-ХОТИМ-РАЗДАТЬ';
-    $url = 'URL-ДО-ФАЙЛА-КОТОРЫЙ-ХОТИМ-РАЗДАТЬ'; 
-    $name = 'ИМЯ РАЗДАЧИ'; //можно написать basename($file)
-    $torrentFile = 'ИМЯ ФАЙЛА ТОРРЕНТА'; //без .torrent на конце
+
+    include 'PATH-TO-FILE/Torrent.php';
+    $file = 'PATH-TO-FILE-FOR-SHARE';
+    $url = 'URL-OF-FILE-TO-SHARE'; 
+    $name = 'SHARE-NAME'; //можно написать basename($file)
+    $torrentFile = 'TORRENT-FILE-NAME'; //без .torrent на конце
     $torrent = new Torrent(array($file), 'udp://tracker.openbittorrent.com:80'); //Добавляем файл и трекер
     $torrent->announce('http://retracker.local/announce'); //Добавляем еще один трекер
     $torrent->url_list(array($url)); //Добавляем Web сида, что бы Ваш файл могли качать с сервера
