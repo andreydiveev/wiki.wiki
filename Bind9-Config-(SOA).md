@@ -1,4 +1,4 @@
-named.conf.local
+/etc/bind/named.conf.local
 
     //
     // Do any local configuration here
