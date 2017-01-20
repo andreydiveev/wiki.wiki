@@ -1,3 +1,7 @@
+Dig. IP shortcut
+
+    # dig ya.ru +short
+
 List block devices
 
     $ lsblk
