@@ -1,3 +1,13 @@
+List block devices
+
+    $ lsblk
+    NAME   MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
+    sr0     11:0    1 1024M  0 rom
+    vda    254:0    0   20G  0 disk
+    ├─vda1 254:1    0 19.1G  0 part /
+    ├─vda2 254:2    0    1K  0 part
+    └─vda5 254:5    0  880M  0 part [SWAP]
+
 /etc/network/interfaces
 
     # The loopback network interface
