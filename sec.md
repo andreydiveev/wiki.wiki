@@ -2,9 +2,17 @@ Unsuccess login attempts
 
     # last -f /var/log/wtmp
 
-Backup of /var/log/btmp
+or
+
+    # utmpdump /var/log/wtmp
+
+Archive version on unsuccess login attempts
 
     # last -f /var/log/btmp
+
+or
+
+    # utmpdump /var/log/btmp
 
 Still logged in
 
@@ -13,3 +21,7 @@ Still logged in
 or
 
     # who
+
+or
+
+    # utmpdump /var/run/utmp
