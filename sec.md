@@ -9,3 +9,7 @@ Backup of /var/log/btmp
 Still logged in
 
     # last -f /var/run/utmp
+
+or
+
+    # who
