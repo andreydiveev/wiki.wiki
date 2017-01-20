@@ -1,3 +1,7 @@
+Set timezone
+
+    # dpkg-reconfigure tzdata
+
 Show all services
 
     # service --status-all
