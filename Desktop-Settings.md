@@ -1,3 +1,7 @@
+Show all services
+
+    # service --status-all
+
 Dig. IP shortcut
 
     # dig ya.ru +short
