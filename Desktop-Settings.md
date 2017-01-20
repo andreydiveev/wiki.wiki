@@ -1,3 +1,8 @@
+GeoIP
+
+    # apt-get install geoip-bin
+    # geoiplookup 27.145.177.75
+
 Set timezone
 
     # dpkg-reconfigure tzdata
