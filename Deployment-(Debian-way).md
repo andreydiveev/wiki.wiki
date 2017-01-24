@@ -113,3 +113,8 @@ Nginx basic http auth:
     }
 
     # service nginx restart
+
+Composer
+
+    $ curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
+
