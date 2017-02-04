@@ -30,6 +30,25 @@ List block devices
     ├─vda2 254:2    0    1K  0 part
     └─vda5 254:5    0  880M  0 part [SWAP]
 
+Partitioning
+
+    # parted /dev/mmcblk0
+    (parted) unit MiB
+    (parted) mkpart primary ext4 794 14803
+    (parted) print
+    Model: SD SD16G (sd/mmc)
+    Disk /dev/mmcblk0: 14804MiB
+    Sector size (logical/physical): 512B/512B
+    Partition Table: msdos
+    Disk Flags:
+    
+    Number  Start    End       Size      Type     File system  Flags
+     1      0.01MiB  61.1MiB   61.1MiB   primary  fat16
+     2      61.1MiB  794MiB    733MiB    primary  ext4
+     3      794MiB   14803MiB  14009MiB  primary
+    
+    (parted) rm 3
+    
 /etc/network/interfaces
 
     # The loopback network interface
