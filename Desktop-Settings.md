@@ -83,6 +83,13 @@ Locales:
     # dpkg-reconfigure -plow locales
     # locales-gen
 
+Disable root login by password:
+
+    # mcedit /etc/ssh/sshd_config
+    ...
+    PermitRootLogin without-password
+    ...
+
 Add user to sudoers (/etc/sudoers):
 
     # Allow members of group sudo to execute any command
