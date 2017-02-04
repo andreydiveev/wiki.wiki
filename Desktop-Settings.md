@@ -89,6 +89,7 @@ Disable root login by password:
     ...
     PermitRootLogin without-password
     ...
+    # service ssh restart
 
 Add user to sudoers (/etc/sudoers):
 
