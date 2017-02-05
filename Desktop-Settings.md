@@ -2,6 +2,10 @@ Download whole site
 
     $ wget -r -k -l 7 -p -E -nc http://site.com/
 
+Bower
+
+    $ npm install -g bower
+
 Node.js
 
     $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
