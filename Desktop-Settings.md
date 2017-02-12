@@ -1,3 +1,16 @@
+Fuse
+
+    $ curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -
+    $ sudo apt-get install -y nodejs
+    $ npm install -g bower
+    $ npm install -g gulp-cli 
+    $ npm install -g gulp
+    $ cd Fuse-1.4.4-demo
+    $ npm install
+    $ bower install
+    $ gulp build
+    $ gulp serve
+
 Composer (one command install)
 
     $ curl https://gist.githubusercontent.com/kotchuprik/42e6115b2d1a0e584bbbc4d5ff3124bf/raw/01777a1b152c76d3acac5a26ca420b3c527de21f/install-composer.sh | bash
