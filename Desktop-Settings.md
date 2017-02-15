@@ -1,3 +1,7 @@
+Download file from browser console
+
+    var links='';links=123;uriContent = "data:application/octet-stream;filename=filename.txt," + encodeURIComponent(links);newWindow=window.open(uriContent, 'filename.txt');
+
 Include jQuery in browser console
 
     var jq = document.createElement('script');
