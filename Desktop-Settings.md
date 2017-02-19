@@ -2,9 +2,13 @@ Autostart. List of services
 
     $ ls /etc/rc*.d
 
-Autostart. Disable service (e.g. munin-node)
+Autostart. Disable service (e.g. mysql)
 
-   $ sudo update-rc.d munin-node disable
+    $ sudo update-rc.d mysql disable
+
+Autostart. Enable service (e.g. mysql)
+
+    $ sudo update-rc.d mysql enable
 
 Show brige interfaces
 
