@@ -2,6 +2,10 @@ Autostart. List of services
 
     $ ls /etc/rc*.d
 
+Autostart. Disable service (e.g. munin-node)
+
+   $ sudo update-rc.d munin-node disable
+
 Show brige interfaces
 
     $ brctl show
