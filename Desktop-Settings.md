@@ -1,3 +1,7 @@
+Show brige interfaces
+
+    $ brctl show
+
 Download file from browser console
 
     var links='';links=123;uriContent = "data:application/octet-stream;filename=filename.txt," + encodeURIComponent(links);newWindow=window.open(uriContent, 'filename.txt');
