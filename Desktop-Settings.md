@@ -1,3 +1,7 @@
+Autostart. List of services
+
+    $ ls /etc/rc*.d
+
 Show brige interfaces
 
     $ brctl show
