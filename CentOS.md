@@ -2,6 +2,7 @@ Networking
 
     $ mcedit /etc/sysconfig/network-scripts/ifcfg-eth0
 
+/etc/sysconfig/network-scripts/ifcfg-eth0
 
     DEVICE=eth0  #Наименование интерфейса, это значение присваивается системой
     HWADDR=08:00:27:6c:e1:fc  #MAC-адрес, менять без необходимости не нужно
