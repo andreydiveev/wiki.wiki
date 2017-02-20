@@ -1,3 +1,11 @@
+**VMware to KVM**
+
+    # tar -tf myvm.ova
+    # tar xvf myvm.ova
+    # file myvm*
+    # qemu-img -h |tail -n1
+    # qemu-img convert -O qcow2 myvm.vmdk myvm.qcow2
+
 QEMU. Supported formats
 
     # qemu-img -h | tail -n1
