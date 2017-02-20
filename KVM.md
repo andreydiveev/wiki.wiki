@@ -1,3 +1,9 @@
+QEMU. Supported formats
+
+    # qemu-img -h | tail -n1
+
+tcpdump
+
     # apt-get install tcpdump
 
 Setup bridge for VM
