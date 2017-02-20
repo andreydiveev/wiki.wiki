@@ -20,6 +20,16 @@ Networking
     IPV6INIT="no"
     USERCTL="no"
 
+/etc/resolv.conf
+
+    nameserver 192.168.1.1
+    nameserver 192.168.1.2
+    nameserver 192.168.1.3
+
+Networking. Restart
+
+    $ service network restart
+
 Open port
 
     $ iptables -I INPUT -p tcp --dport 80 -m state --state NEW -j ACCEPT
