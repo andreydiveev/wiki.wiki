@@ -1,3 +1,7 @@
+Run a script at sturtup
+
+    # chkconfig --level 345 zabbix-agent on
+
 Networking
 
     $ mcedit /etc/sysconfig/network-scripts/ifcfg-eth0
