@@ -1,3 +1,7 @@
+Fix MAC-address issue after storage migrating
+
+    # rm /etc/udev/rules.d/70-persistent-net.rules
+
 KVM to VMware
 
     # qemu-img convert /dev/vg0/myvm -O vmdk myvm.vmdk    
