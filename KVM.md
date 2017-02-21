@@ -1,3 +1,7 @@
+KVM to VMware
+
+    # qemu-img convert /dev/vg0/myvm -O vmdk myvm.vmdk    
+
 **VMware to KVM**
 
     # tar -tf myvm.ova
