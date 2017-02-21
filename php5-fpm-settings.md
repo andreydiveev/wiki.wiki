@@ -1,3 +1,7 @@
-pm.max_children 50 (default 5)
+Important performance settings (/etc/php5/fpm/pool.d/www.conf):
 
-listen.allowed_clients - set to allow the IP of external Nginx
+    pm.max_children 50 (default 5)
+
+Set to allow the IP of external Nginx
+
+    listen.allowed_clients
