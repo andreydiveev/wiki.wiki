@@ -66,8 +66,10 @@ for Jessie:
     # apt-get update
     # apt-get install snmpd snmptt zabbix-server-mysql zabbix-frontend-php zabbix-agent
 
-    # sed -i 's/Server=127.0.0.1/Server=10.10.10.10/g' /etc/zabbix/zabbix_agentd.conf
-    # sed -i 's/ServerActive=127.0.0.1/ServerActive=10.10.10.10/g' /etc/zabbix/zabbix_agentd.conf
+    # export ZABBIX_SERVER_IP="$(dig +short zabbix.example.org)"
+
+    # sed -i "s/Server=127.0.0.1/Server=$ZABBIX_SERVER_IP/g" /etc/zabbix/zabbix_agentd.conf
+    # sed -i "s/ServerActive=127.0.0.1/ServerActive=$ZABBIX_SERVER_IP/g" /etc/zabbix/zabbix_agentd.conf
 
     # service zabbix-agent restart
     # service zabbix-server start
