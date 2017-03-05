@@ -1,4 +1,4 @@
-Nginx minimal config
+Nginx minimal config (with php7.0-fpm):
 
     server {
         server_name example.org www.example.org;
