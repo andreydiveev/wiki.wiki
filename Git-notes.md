@@ -1,3 +1,7 @@
+Git clone mirror
+
+    # git clone --mirror git@example.org:myusername/myrepo.git
+
 Git pre-commit hook:
 
     #!/bin/sh
