@@ -1,3 +1,8 @@
+Logout other user from terminal:
+
+    $ who
+    $ sudo pkill -KILL -u <username>
+
 Autostart. List of services
 
     $ ls /etc/rc*.d
