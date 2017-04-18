@@ -1,4 +1,4 @@
-Install using curl
+Install using wget
 
-    curl -o bootstrap-salt.sh -L https://bootstrap.saltstack.com
-    sudo sh bootstrap-salt.sh git develop
+    wget -O bootstrap-salt.sh https://bootstrap.saltstack.com
+    sudo sh bootstrap-salt.sh
