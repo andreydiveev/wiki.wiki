@@ -1,3 +1,4 @@
+Basic commands
     
     docker build -t friendlyname .  # Create image using this directory's Dockerfile
     docker run -p 4000:80 friendlyname  # Run "friendlyname" mapping port 4000 to 80
