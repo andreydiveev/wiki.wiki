@@ -26,3 +26,7 @@ Basic commands
     docker tag <image> username/repository:tag  # Tag <image> for upload to registry
     docker push username/repository:tag            # Upload tagged image to registry
     docker run username/repository:tag                   # Run image from a registry
+
+Run a command in a running container
+
+    docker container exec mycontainer ls -la /etc/nginx
