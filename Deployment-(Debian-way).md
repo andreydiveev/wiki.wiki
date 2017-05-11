@@ -53,6 +53,11 @@ Memcached
 
 Zabbix 2.2 for Debian 7:
 
+for Ubuntu:
+
+    # wget http://repo.zabbix.com/zabbix/2.2/ubuntu/pool/main/z/zabbix-release/zabbix-release_2.2-1+trusty_all.deb
+    # dpkg -i zabbix-release_2.2-1+trusty_all.deb
+
 for Wheezy:
 
     # wget http://repo.zabbix.com/zabbix/2.2/debian/pool/main/z/zabbix-release/zabbix-release_2.2-1+wheezy_all.deb
