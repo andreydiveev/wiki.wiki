@@ -1,3 +1,7 @@
+Show services on port:
+
+    $ grep 110 /etc/services
+
 Logout other user from terminal:
 
     $ who
