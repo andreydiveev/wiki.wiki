@@ -38,3 +38,7 @@ Install (Debain 7)
 LVM info (Logical Volume Manager)
 
     # lvs
+
+Creating file system (e.g. for /home/)
+
+    # mkfs.ext4 /dev/vg0/home
