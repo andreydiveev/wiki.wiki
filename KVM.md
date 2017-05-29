@@ -35,7 +35,6 @@ Install (Debain 7)
 
     # aptitude install qemu-kvm libvirt-bin
 
-LVM info
+LVM info (Logical Volume Manager)
 
    # lvs
-
