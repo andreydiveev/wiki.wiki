@@ -30,3 +30,8 @@ Setup bridge for VM
       <model type='virtio'/>
       <address type='pci' domain='0x0000' bus='0x00' slot='0x03' function='0x0'/>
     </interface>
+
+Install (Debain 7)
+
+    # aptitude install qemu-kvm libvirt-bin
+
