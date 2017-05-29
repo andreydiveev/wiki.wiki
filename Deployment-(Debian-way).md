@@ -63,7 +63,7 @@ for Debian 7 (Wheezy):
     # wget http://repo.zabbix.com/zabbix/2.2/debian/pool/main/z/zabbix-release/zabbix-release_2.2-1+wheezy_all.deb
     # dpkg -i zabbix-release_2.2-1+wheezy_all.deb
 
-for Debian 7 (Jessie):
+for Debian 8 (Jessie):
 
     # wget http://repo.zabbix.com/zabbix/3.0/debian/pool/main/z/zabbix-release/zabbix-release_3.0-1+jessie_all.deb
     # dpkg -i zabbix-release_3.0-1+jessie_all.deb
