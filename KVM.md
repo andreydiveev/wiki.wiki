@@ -37,4 +37,4 @@ Install (Debain 7)
 
 LVM info (Logical Volume Manager)
 
-   # lvs
+    # lvs
