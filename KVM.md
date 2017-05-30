@@ -1,3 +1,7 @@
+Install KVM 
+
+    # aptitude install qemu-kvm libvirt-bin
+
 Fix MAC-address issue after storage migrating
 
     # rm /etc/udev/rules.d/70-persistent-net.rules
