@@ -1,3 +1,8 @@
+Copy disk data to another host
+
+    # nc -l 1234 | dd of=/dev/<vgname>/<lvname>
+    # dd if=/dev/<vgname>/<lvname> | nc <targetip> 1234 
+
 Reset (MAC)
 
     # rm /etc/udev/rules.d/70-persistent-net.rules
