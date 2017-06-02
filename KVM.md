@@ -54,11 +54,11 @@ Creating file system (e.g. for /home/)
 Moving VM disk to another host:
 
     On source host...
-    # qemu-img convert -O qcow2 /dev/vg0/my-vm-disk my-vm-disk.qcow2
+    # qemu-img convert -p -O qcow2 /dev/vg0/my-vm-disk my-vm-disk.qcow2
     # scp my-vm-disk.qcow2 target.example.org:/home/myuser/
     
     On target host...
-    # qemu-img convert -O raw my-vm-disk.qcow2 /dev/vg0/my-vm-disk
+    # qemu-img convert -p -O raw my-vm-disk.qcow2 /dev/vg0/my-vm-disk
    
 
 VM migration to another host (MAY CORRUPT DISK DATA!!!):
