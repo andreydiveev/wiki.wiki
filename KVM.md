@@ -86,12 +86,12 @@ Move VM to another host (using snapshot):
 
     server1# virsh dumpxml virtual > virtual.xml
     server1# virsh save virtual virtual.state
-    server1# lvcreate --snapshot -L10G -n virtual-snap /dev/vg/virtual
+    server1# lvcreate --snapshot -L10G -n virtual-snap /dev/vg0/virtual
     server1# virsh restore virtual.state
-    server1# dd if=/dev/vg/virtual-snap bs=1M | gzip -c | pv -ptrb | ssh me@server2 "gunzip -c | sudo dd of=/dev/vg/virtual"
+    server1# dd if=/dev/vg0/virtual-snap bs=1M | gzip -c | pv -ptrb | ssh me@server2 "gunzip -c | sudo dd of=/dev/vg0/virtual"
     server1# scp virtual.xml me@server2:~/
     server1# scp virtual.state me@server2:~/
-    server1# lvremove /dev/vg/virtual-snap
+    server1# lvremove /dev/vg0/virtual-snap
     server2# virsh define virtual.xml
     server2# virsh restore virtual.state
 
