@@ -95,3 +95,7 @@ Move VM to another host (using snapshot):
     server2# virsh define virtual.xml
     server2# virsh restore virtual.state
 
+List block devices (with filesystems):
+
+    # lsblk -f
+
