@@ -99,3 +99,8 @@ List block devices (with filesystems):
 
     # lsblk -f
 
+Restart networking without reboot:
+
+    # ifdown -a
+    # ifup -a
+
