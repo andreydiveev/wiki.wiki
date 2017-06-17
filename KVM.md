@@ -104,3 +104,7 @@ Restart networking without reboot (DO NOW USE REMOTELY!!!):
     # ifdown -a
     # ifup -a
 
+Show superblocks:
+
+    # dumpe2fs /dev/vda1 | grep superblock
+
