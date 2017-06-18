@@ -108,3 +108,12 @@ Show superblocks:
 
     # dumpe2fs /dev/vda1 | grep superblock
 
+Access to VM console from host (for Ubuntu guest!):
+
+    myguest# cp /etc/init/tty1.conf /etc/init/ttyS0.conf
+    myguest# sed -i "s/exec \/sbin\/getty -8 38400 tty1/exec \/sbin\/getty -8 115200 ttyS0 xterm/g" tty1.conf
+    host# virsh shutdown myguest
+    host# virsh start myguest
+    host# virsh console myguest
+
+ 
