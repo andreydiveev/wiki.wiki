@@ -1,3 +1,7 @@
+Show Debain version:
+
+    # cat /etc/debian_version
+
 Copy disk data to another host
 
     # nc -l 1234 | dd of=/dev/<vgname>/<lvname>
