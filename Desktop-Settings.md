@@ -1,6 +1,6 @@
 Show dd progress (e.g. 2GB file):
 
-    # dd if=source.img | pv -s 2GB | dd of=target.img
+    # dd if=source.img | pv -s 2G | dd of=target.img
 
 Show Debain version:
 
