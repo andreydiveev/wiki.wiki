@@ -1,3 +1,7 @@
+Show dd progress (e.g. 2GB file):
+
+    # dd if=source.img | pv -s 2GB | dd of=target.img
+
 Show Debain version:
 
     # cat /etc/debian_version
