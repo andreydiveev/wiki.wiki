@@ -108,6 +108,10 @@ Show superblocks:
 
     # dumpe2fs /dev/vda1 | grep superblock
 
+Show superblock size:
+
+    # dumpe2fs /dev/vda1 | grep -i "block size"
+
 Access to VM console from host (for Ubuntu guest!):
 
     myguest# cp /etc/init/tty1.conf /etc/init/ttyS0.conf
