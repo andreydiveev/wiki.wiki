@@ -1,0 +1,4 @@
+Show ports:
+
+    # netstat -npl
+
