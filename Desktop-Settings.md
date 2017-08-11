@@ -1,6 +1,8 @@
 Enable colors (.bashrc)
 
-    alias ls='ls --color=auto'
+    export LS_OPTIONS='--color=auto'
+    eval "`dircolors`"
+    alias ls='ls $LS_OPTIONS'
 
 Show dd progress (e.g. 2GB file):
 
