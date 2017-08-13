@@ -17,7 +17,7 @@ Initial /etc/apt/sources.list
 
     # apt-get update
     # apt-get dist-upgrade
-    # apt-get install mysql-server mysql-client php5-mysql php5-dev php-pear memcached php5-memcache nginx php5-cli php5-common sqlite php5-sqlite php5-cgi php5-fpm fcgiwrap mysql-server php5-mysql php5-curl php5-gd memcached php5-memcached siege mc make git sshfs htop ncdu libssh2-1 libssh2-1-dev subversion mercurial imagemagick libmagickwand-dev cmake libncurses5-dev libevent-dev libjudy-dev curl libcurl3 libcurl3-dev ssh dnsutils php5-intl telnet pv
+    # apt-get install mysql-server mysql-client php5-mysql php5-dev php-pear memcached php5-memcache nginx php5-cli php5-common sqlite php5-sqlite php5-cgi php5-fpm fcgiwrap mysql-server php5-mysql php5-curl php5-gd memcached php5-memcached siege mc make git sshfs htop ncdu libssh2-1 libssh2-1-dev subversion mercurial imagemagick libmagickwand-dev cmake libncurses5-dev libevent-dev libjudy-dev curl libcurl3 libcurl3-dev ssh dnsutils php5-intl telnet pv landscape-common
     # update-alternatives --config editor
     # apt-get install phpmyadmin
     # mkdir /var/www
