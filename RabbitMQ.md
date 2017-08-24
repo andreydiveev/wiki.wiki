@@ -1,3 +1,7 @@
+Allow guest user (/etc/rabbitmq.config):
+
+  [{rabbit, [{loopback_users, []}]}].
+
 Enable web-interface:
 
     sudo rabbitmq-plugins enable rabbitmq_management
