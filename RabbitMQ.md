@@ -1,4 +1,4 @@
-Allow guest user (/etc/rabbitmq.config):
+Allow guest user (/etc/rabbitmq/rabbitmq.config):
 
     [{rabbit, [{loopback_users, []}]}].
 
