@@ -1,6 +1,6 @@
 Allow guest user (/etc/rabbitmq.config):
 
-  [{rabbit, [{loopback_users, []}]}].
+   [{rabbit, [{loopback_users, []}]}].
 
 Enable web-interface:
 
