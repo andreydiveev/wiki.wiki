@@ -1,3 +1,7 @@
+Export:
+
+    # rabbitmqadmin export rabbit.definitions.json
+
 Allow guest user (/etc/rabbitmq/rabbitmq.config):
 
     [{rabbit, [{loopback_users, []}]}].
