@@ -1,3 +1,7 @@
+Replace in all files recursive (via sed):
+
+    find ./ -type f -exec sed -i -e 's/apple/orange/g' {} \;
+
 Grep colors:
 
     export GREP_OPTIONS='--color=auto'
