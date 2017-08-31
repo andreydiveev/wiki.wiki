@@ -1,4 +1,32 @@
-http://www.jamesrobertson.eu/blog/2014/jan/08/installing-bitcoind-on-debian.html
+Bitcoin:
+
+    Installing bitcoind on Debian
+    
+    Installing bitcoind in summary:
+    
+    * git clone the bitcoin repository
+    * run the initial shell script autogen
+    * apt-get install the missing libdb_cxx headers
+    * apt-get install lib-all-boost
+    * ./configure --with-incompatible-bdb && make && sudo make install
+    
+    Here's the steps I followed:
+    
+    [# `./autogen.sh`
+    # `git clone https://github.com/bitcoin/bitcoin.git`
+    # `sudo apt-get install libdb5.1++-dev`
+    # `sudo apt-get install libboost-all-dev`
+    # `./configure --with-incompatible-bdb`
+    # `make`
+    # `sudo make install`
+    # `bitcoind` ]
+    
+    ## Resources
+    
+    * [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
+    * [Installing bitcoin in ubuntu](https://birdchan.com/home/2013/11/26/installing-bitcoin-in-ubuntu/)
+    
+    bitcoin debian install howto
 
 Packages
 
