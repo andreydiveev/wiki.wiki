@@ -1,3 +1,7 @@
+Grep colors:
+
+    export GREP_OPTIONS='--color=auto'
+
 Enable colors (.bashrc)
 
     export LS_OPTIONS='--color=auto'
