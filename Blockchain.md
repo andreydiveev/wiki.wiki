@@ -32,3 +32,4 @@ Packages
 
     apt-get install git make gcc build-essential libssl-dev libdb5.3++-dev libboost-all-dev
 
+    dpkg -S /usr/include/db_cxx.h
