@@ -1,3 +1,8 @@
+SWAP setup:
+
+    dd if=/dev/zero of=/mnt/swapfile bs=1M count=1024
+    mkswap /mnt/swapfile
+
 Replace in all files recursive (via sed):
 
     find ./ -type f -exec sed -i -e 's/apple/orange/g' {} \;
