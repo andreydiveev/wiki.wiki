@@ -1,3 +1,7 @@
+Print specific line of file (e.g. line 5):
+
+    $ sed -n 5p filename
+
 SWAP enable:
 
     dd if=/dev/zero of=/mnt/swapfile bs=1M count=1024
