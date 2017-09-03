@@ -1,3 +1,7 @@
+Show incoming connections:
+
+    # pktstat -n
+
 Print specific line of file (e.g. line 5):
 
     $ sed -n 5p filename
