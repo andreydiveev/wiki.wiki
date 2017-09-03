@@ -1,6 +1,6 @@
 SWAP enable:
 
-    dd if=/dev/zero of=/mnt/swapfile bs=1M count=1024
+    dd if=/dev/zero of=/mnt/swapfile bs=1M count=4096
     mkswap /mnt/swapfile
     chmod 600 /mnt/swapfile
     swapon /mnt/swapfile
