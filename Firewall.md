@@ -22,3 +22,7 @@ Disable:
 
     # ufw disable
 
+Show rules:
+
+    # ufw status
+
