@@ -6,6 +6,10 @@ Open port:
 
     # ufw allow 1194/udp
 
+Open both tcp and udp:
+
+    # ufw allow 1194
+
 Remove rule:
 
     # ufw delete allow 1194/udp
