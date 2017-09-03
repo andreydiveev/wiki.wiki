@@ -38,5 +38,5 @@ BerkeleyDB
 
 Build:
 
-    barcoin/src# make -f makefile.osx USE_UPNP=-
+    barcoin/src# make -f makefile.unix USE_UPNP=-
 
