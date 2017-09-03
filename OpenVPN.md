@@ -13,3 +13,7 @@ Server:
     cd /etc/openvpn/easy-rsa/keys
     cp ca.crt ca.key dh2048.pem server.crt server.key /etc/openvpn
 
+Client:
+
+    
+
