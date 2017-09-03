@@ -35,3 +35,8 @@ Packages
 BerkeleyDB
 
     dpkg -S /usr/include/db_cxx.h
+
+Build:
+
+    barcoin/src# make -f makefile.osx USE_UPNP=-
+
