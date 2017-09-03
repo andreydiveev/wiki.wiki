@@ -16,6 +16,6 @@ Show SWAP file:
 
 Add to fstab (/etc/fstab):
 
-    /var/cache/swap/myswap    none    swap    sw    0   0
+    /var/cache/swap/swapfile    none    swap    sw    0   0
 
 
