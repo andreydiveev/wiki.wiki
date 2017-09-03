@@ -1,15 +1,21 @@
 SWAP enable:
 
-    dd if=/dev/zero of=/mnt/swapfile bs=1M count=4096
-    mkswap /mnt/swapfile
-    chmod 600 /mnt/swapfile
-    swapon /mnt/swapfile
+    mkdir -p /var/cache/swap/
+    dd if=/dev/zero of=/var/cache/swap/swapfile bs=1M count=4096
+    mkswap /var/cache/swap/swapfile
+    chmod 600 /var/cache/swap/swapfile
+    swapon /var/cache/swap/swapfile
 
 SWAP disable:
 
-    swapoff /mnt/swapfile
+    swapoff /var/cache/swap/swapfile
 
 Show SWAP file:
 
     swapon -s
+
+Add to fstab (/etc/fstab):
+
+    /var/cache/swap/myswap    none    swap    sw    0   0
+
 
