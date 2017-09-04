@@ -42,7 +42,7 @@ Build:
 
 Qt wallet (Debian8):
 
-    apt install qt4-default qt4-qmake
+    apt install build-essential qt4-default qt4-qmake
     qmake "USE_UPNP=-"
     make
 
