@@ -40,9 +40,9 @@ Build:
 
     barcoin/src# make -f makefile.unix USE_UPNP=-
 
-Qt wallet (Debian8):
+Qt wallet (Ubuntu):
 
-    apt install build-essential libssl-dev qt4-default qt4-qmake
+    apt install build-essential libssl-dev libboost-all-dev qt4-default qt4-qmake
     qmake "USE_UPNP=-"
     make
 
