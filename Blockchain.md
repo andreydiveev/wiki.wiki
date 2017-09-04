@@ -40,3 +40,7 @@ Build:
 
     barcoin/src# make -f makefile.unix USE_UPNP=-
 
+Qt wallet (Debian8):
+
+    apt install qt4-qmake
+
