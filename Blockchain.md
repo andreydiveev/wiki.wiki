@@ -42,5 +42,5 @@ Build:
 
 Qt wallet (Debian8):
 
-    apt install qt4-qmake
+    apt install qt4-default qt4-qmake
 
