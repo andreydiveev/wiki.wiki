@@ -42,7 +42,7 @@ Build:
 
 Qt wallet (Ubuntu):
 
-    apt install build-essential libssl-dev libboost-all-dev qt4-default qt4-qmake
+    apt install build-essential libssl-dev libboost-all-dev libdb5.3++-dev qt4-default qt4-qmake
     qmake "USE_UPNP=-"
     make
 
