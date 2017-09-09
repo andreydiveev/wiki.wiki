@@ -46,3 +46,9 @@ Qt wallet (Ubuntu):
     qmake "USE_UPNP=-"
     make
 
+Setup boost on Windows (in MinGW!):
+
+    cd \deps\boost-1.53.0\
+    cmd //c /c/deps/boost_1_53_0/bootstrap.bat mingw
+    b2 --build-type=complete --with-chrono --with-filesystem --with-program_options --with-system --with-thread toolset=gcc stage
+
