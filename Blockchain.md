@@ -46,7 +46,14 @@ Qt wallet (Ubuntu):
     qmake "USE_UPNP=-"
     make
 
-Setup boost on Windows (in MinGW!):
+Build Berkeley-DB on Windows (in MinGW):
+
+    /c/deps$ tar xvfz db-4.8.30.NC.tar.gz
+    /c/deps$ cd db-4.8.30.NC/build_unix
+    /c/deps$ ../dist/configure --disable-replication --enable-mingw --enable-cxx
+    /c/deps$ make
+
+Setup boost on Windows (in MinGW):
 
     cd \deps\boost-1.53.0\
     cmd //c /c/deps/boost_1_53_0/bootstrap.bat mingw
