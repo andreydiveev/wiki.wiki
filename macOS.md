@@ -1,6 +1,6 @@
 Essentials:
 
-   # brew install wget
+    # brew install wget
 
 Installing php pcntl:
 
