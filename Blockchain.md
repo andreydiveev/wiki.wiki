@@ -63,3 +63,15 @@ Install qt4 on macOS:
 
     # brew install cartr/qt4/qt
 
+Install Berkeley-DB (5.3.21) on macOS:
+
+    # curl -O http://download.oracle.com/berkeley-db/db-5.3.21.tar.gz
+    # tar -xvf db-5.3.21.tar.gz
+    # cd db-5.3.21/
+    # curl -OL https://raw.github.com/andreydiveev/os-x-berkeleydb-patch/master/atomic.patch
+    # patch src/dbinc/atomic.h < atomic.patch
+    # cd build_unix
+    # ../dist/configure --prefix=/Users/bmcduffi
+    # make
+    # make install
+
