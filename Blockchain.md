@@ -59,3 +59,7 @@ Setup boost on Windows (in MinGW):
     cmd //c /c/deps/boost_1_53_0/bootstrap.bat mingw
     b2 --build-type=complete --with-chrono --with-filesystem --with-program_options --with-system --with-thread toolset=gcc stage
 
+Install qt4 on macOS:
+
+    # brew install cartr/qt4/qt
+
