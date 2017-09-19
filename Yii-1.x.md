@@ -1,6 +1,6 @@
 Nginx config (min):
 
-        server {
+    server {
         listen 80;
         root   /var/www/mysite/web;
         index index.html index.php;
