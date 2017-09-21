@@ -8,3 +8,7 @@ Pool (CPU):
     make
     ./minerd -a scrypt -t 6 -s 4 -o stratum+tcp://ssvpool-ann.ddns.net:4010 -u Weblogin.WorkerName -p WorkerPassword
 
+stratum dependencies:
+
+    apt install libgmp3-dev
+
