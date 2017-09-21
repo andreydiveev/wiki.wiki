@@ -14,7 +14,8 @@ stratum dependencies:
     $ git clone http://github.com/ndevilla/iniparser.git
     $ cd iniparser
     $ make
-    $ cp libiniparser.* /usr/lib/
+    $ mkdir /usr/lib/iniparser
+    $ cp libiniparser.* /usr/lib/iniparser
     $ cp src/iniparser.h /usr/local/include
     $ cp src/dictionary.h /usr/local/include
 
