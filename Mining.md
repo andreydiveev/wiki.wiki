@@ -10,5 +10,5 @@ Pool (CPU):
 
 stratum dependencies:
 
-    apt install libgmp3-dev libmysqlclient-dev libcurl4-openssl-dev
+    apt install libgmp3-dev libmysqlclient-dev libcurl4-openssl-dev pkg-config
 
