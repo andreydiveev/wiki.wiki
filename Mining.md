@@ -10,5 +10,5 @@ Pool (CPU):
 
 stratum dependencies:
 
-    apt install libgmp3-dev
+    apt install libgmp3-dev libmysqlclient-dev
 
