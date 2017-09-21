@@ -10,5 +10,11 @@ Pool (CPU):
 
 stratum dependencies:
 
-    apt install libgmp3-dev libmysqlclient-dev libcurl4-openssl-dev pkg-config
+    $ apt install libgmp3-dev libmysqlclient-dev libcurl4-openssl-dev pkg-config
+    $ git clone http://github.com/ndevilla/iniparser.git
+    $ cd iniparser
+    $ make
+    $ cp libiniparser.* /usr/lib/
+    $ cp src/iniparser.h /usr/local/include
+    $ cp src/dictionary.h /usr/local/include
 
