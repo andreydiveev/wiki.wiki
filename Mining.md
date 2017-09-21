@@ -12,5 +12,5 @@ stratum
 https://github.com/tpruvot/yiimp/tree/next/stratum
 dependencies:
 
-    $ apt install libgmp3-dev libmysqlclient-dev libcurl4-openssl-dev pkg-config libidn11-dev librtmp-dev libssh2-1-dev
+    $ apt install libgmp3-dev libmysqlclient-dev libcurl4-openssl-dev pkg-config libidn11-dev librtmp-dev libssh2-1-dev libkrb5-dev
   
