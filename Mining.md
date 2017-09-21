@@ -8,13 +8,9 @@ Pool (CPU):
     make
     ./minerd -a scrypt -t 6 -s 4 -o stratum+tcp://ssvpool-ann.ddns.net:4010 -u Weblogin.WorkerName -p WorkerPassword
 
-stratum dependencies:
+stratum 
+https://github.com/tpruvot/yiimp/tree/next/stratum
+dependencies:
 
-    $ apt install libgmp3-dev libmysqlclient-dev libcurl4-openssl-dev pkg-config
-
-Build iniparser:
-
-    $ git clone http://github.com/ndevilla/iniparser.git
-    $ cd iniparser
-    $ make
-
+    $ apt install libgmp3-dev libmysqlclient-dev libcurl4-openssl-dev pkg-config libidn11-dev
+  
