@@ -77,6 +77,6 @@ Install Berkeley-DB (5.3.21) on macOS:
 
 API calls:
 
-| Command      | Parameters  | Description         | wallet unlock required |
+| Command      | Parameters  | Description         | Wallet unlock required |
 |--------------|-------------|---------------------|------------------------|
 | listaccounts | [minconf=1] | Returns Object that has account names as keys, account balances as values.  | N  |
