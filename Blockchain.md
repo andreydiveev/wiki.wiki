@@ -77,4 +77,8 @@ Install Berkeley-DB (5.3.21) on macOS:
 
 API calls:
 
-listaccounts | 123
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
