@@ -1,3 +1,7 @@
+Include file to rc.local:
+
+    . /path/to/custom/rc.local
+
 Show incoming connections:
 
     # pktstat -n
