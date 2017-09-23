@@ -75,3 +75,6 @@ Install Berkeley-DB (5.3.21) on macOS:
     # make
     # make install
 
+API calls:
+
+listaccounts | 123
