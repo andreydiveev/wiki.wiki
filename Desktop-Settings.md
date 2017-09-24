@@ -1,7 +1,3 @@
-Show user limits:
-
-    # cat /proc/<pid of any user's process>/limits
-
 Include file to rc.local:
 
     # add to /etc/rc.local before `exit 0`
