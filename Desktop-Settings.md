@@ -16,16 +16,6 @@ Replace in all files recursive (via sed):
 
     find ./ -type f -exec sed -i -e 's/apple/orange/g' {} \;
 
-Grep colors:
-
-    export GREP_OPTIONS='--color=auto'
-
-Enable colors (.bashrc)
-
-    export LS_OPTIONS='--color=auto'
-    eval "`dircolors`"
-    alias ls='ls $LS_OPTIONS'
-
 Show dd progress (e.g. 2GB file):
 
     # dd if=source.img | pv -s 2G | dd of=target.img
