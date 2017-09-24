@@ -2,6 +2,10 @@ Add user to group:
 
     # usermod -aG groupname username
 
+Remove user from group:
+
+    # gpasswd -d username groupname
+
 Set primary group:
 
     # usermod -g groupname username
