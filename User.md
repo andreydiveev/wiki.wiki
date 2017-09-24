@@ -1,3 +1,13 @@
+Grep colors:
+
+    export GREP_OPTIONS='--color=auto'
+
+Enable colors (.bashrc)
+
+    export LS_OPTIONS='--color=auto'
+    eval "`dircolors`"
+    alias ls='ls $LS_OPTIONS'
+
 Show user processes:
 
     # ps -u username
