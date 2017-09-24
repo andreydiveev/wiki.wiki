@@ -18,3 +18,6 @@ Return to names session:
 
     # screen -r striptname
 
+Kill screen:
+
+    # screen -X -S sessionname quit
