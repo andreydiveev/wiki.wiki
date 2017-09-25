@@ -30,7 +30,7 @@ Bitcoin:
 
 Packages
 
-    apt-get install git make gcc build-essential libssl-dev libdb5.3++-dev libboost-all-dev
+    apt install git build-essential libssl-dev libdb5.3++-dev libboost-all-dev
 
 BerkeleyDB
 
