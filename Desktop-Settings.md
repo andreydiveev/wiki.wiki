@@ -1,3 +1,7 @@
+Sudo:
+
+    su - www-data -s /bin/bash -c "echo test > /var/www/current/runtime/logs/app.log"
+
 Include file to rc.local:
 
     # add to /etc/rc.local before `exit 0`
