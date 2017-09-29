@@ -1,8 +1,5 @@
-Disable root login by password:
+Disable login by password (/etc/ssh/sshd_config and `service ssh restart`):
 
-    # mcedit /etc/ssh/sshd_config
-    ...
     PermitRootLogin without-password
-    ...
-    # service ssh restart
+    PasswordAuthentication no
 
