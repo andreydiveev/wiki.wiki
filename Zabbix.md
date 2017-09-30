@@ -1,5 +1,7 @@
-Default login: `Admin`  
-Default password: `zabbix`
+Default login:
+
+    Admin
+    zabbix
 
 Ubuntu 14.04 LTS:
 
