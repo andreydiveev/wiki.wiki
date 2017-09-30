@@ -57,34 +57,36 @@ Default login:
 Nginx config:
 
     server {
-    listen 80;
+        listen 80;
 
-    root /usr/share/zabbix;
-    access_log /var/log/nginx/zabbix.access.log;
-    server_name zabbix.site.org;
+        root /usr/share/zabbix;
+        access_log /var/log/nginx/zabbix.access.log;
+        server_name zabbix.site.org;
 
-    location / {
-        index index.php index.html index.htm;
-    }
+        location / {
+            auth_basic "Please, sign in:";
+            auth_basic_user_file /etc/nginx/.htpasswd;
+            index index.php index.html index.htm;
+        }
 
-    location ~ \.php$ {
-        fastcgi_pass unix:/var/run/php5-fpm.sock;
-        fastcgi_index index.php;
-        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
-        include fastcgi_params;
-        fastcgi_param PHP_VALUE "
-            max_execution_time = 300
-            memory_limit = 128M
-            post_max_size = 16M
-            upload_max_filesize = 2M
-            max_input_time = 300
-            date.timezone = Europe/Moscow
-            always_populate_raw_post_data = -1
-        ";
-        fastcgi_buffers 8 256k;
-        fastcgi_buffer_size 128k;
-        fastcgi_intercept_errors on;
-        fastcgi_busy_buffers_size 256k;
-        fastcgi_temp_file_write_size 256k;
-     }
+        location ~ \.php$ {
+            fastcgi_pass unix:/var/run/php5-fpm.sock;
+            fastcgi_index index.php;
+            fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+            include fastcgi_params;
+            fastcgi_param PHP_VALUE "
+                max_execution_time = 300
+                memory_limit = 128M
+                post_max_size = 16M
+                upload_max_filesize = 2M
+                max_input_time = 300
+                date.timezone = Europe/Moscow
+                always_populate_raw_post_data = -1
+            ";
+            fastcgi_buffers 8 256k;
+            fastcgi_buffer_size 128k;
+            fastcgi_intercept_errors on;
+            fastcgi_busy_buffers_size 256k;
+            fastcgi_temp_file_write_size 256k;
+        }
     }
