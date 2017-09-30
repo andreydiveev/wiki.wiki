@@ -21,7 +21,7 @@ Debian 9 (Stretch):
 Install:
    
     # apt-get update
-    # apt-get install snmpd snmptt zabbix-server-mysql zabbix-frontend-php zabbix-agent
+    # apt-get install zabbix-server-mysql zabbix-frontend-php zabbix-agent
     
     # export ZABBIX_SERVER_IP="$(dig +short zabbix.example.org)"
     
