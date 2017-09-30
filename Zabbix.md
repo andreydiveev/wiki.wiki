@@ -49,11 +49,6 @@ Install:
     # cat /etc/zabbix/web/zabbix.conf.php
     # cat /etc/zabbix/zabbix_server.conf | grep DBPassword
 
-Default login:
-
-    Admin
-    zabbix
-
 Base-auth:
 
     htpasswd -c /etc/nginx/.htpasswd exampleuser
@@ -95,3 +90,9 @@ Nginx config:
             fastcgi_temp_file_write_size 256k;
         }
     }
+
+Default login:
+
+    Admin
+    zabbix
+
