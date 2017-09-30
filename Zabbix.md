@@ -44,6 +44,10 @@ Install:
     # cd zabbix-*
     # cd database/mysql
     # cat schema.sql images.sql data.sql | mysql -uzabbix -v -p zabbix
+    
+    # cp /usr/share/zabbix/conf/zabbix.conf.php.example /etc/zabbix/web/zabbix.conf.php
+    # cat /etc/zabbix/web/zabbix.conf.php
+    # cat /etc/zabbix/zabbix_server.conf | grep DBPassword
 
 Nginx config:
 
