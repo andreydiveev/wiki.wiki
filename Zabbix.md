@@ -50,7 +50,7 @@ Nginx config:
 
     root /usr/share/zabbix;
     access_log /var/log/nginx/zabbix.access.log;
-    server_name zabbix.ok.plus;
+    server_name zabbix.site.org;
 
     location / {
         index index.php index.html index.htm;
