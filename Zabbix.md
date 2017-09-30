@@ -49,8 +49,10 @@ Install:
     # cat /etc/zabbix/web/zabbix.conf.php
     # cat /etc/zabbix/zabbix_server.conf | grep DBPassword
 
+
 Default login: `Admin`  
 Default password: `zabbix`
+
 
 Nginx config:
 
