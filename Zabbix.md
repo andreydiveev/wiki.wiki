@@ -54,6 +54,11 @@ Default login:
     Admin
     zabbix
 
+Base-auth:
+
+    htpasswd -c /etc/nginx/.htpasswd exampleuser
+
+
 Nginx config:
 
     server {
