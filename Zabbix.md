@@ -1,8 +1,3 @@
-Default login:
-
-    Admin
-    zabbix
-
 Ubuntu 14.04 LTS:
 
     wget http://repo.zabbix.com/zabbix/2.2/ubuntu/pool/main/z/zabbix-release/zabbix-release_2.2-1+trusty_all.deb
@@ -54,6 +49,10 @@ Install:
     # cat /etc/zabbix/web/zabbix.conf.php
     # cat /etc/zabbix/zabbix_server.conf | grep DBPassword
 
+Default login:
+
+    Admin
+    zabbix
 
 Nginx config:
 
