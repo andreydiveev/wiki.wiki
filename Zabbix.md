@@ -1,3 +1,6 @@
+Default login: `Admin`  
+Default password: `zabbix`
+
 Ubuntu 14.04 LTS:
 
     wget http://repo.zabbix.com/zabbix/2.2/ubuntu/pool/main/z/zabbix-release/zabbix-release_2.2-1+trusty_all.deb
