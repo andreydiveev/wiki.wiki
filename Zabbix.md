@@ -33,10 +33,7 @@ Install:
     
     # ln -s /usr/share/zabbix/ /var/www/zabbix
     
-    # mysql -uroot -p
-    create database zabbix character set utf8 collate utf8_bin;
-    grant all privileges on zabbix.* to zabbix@"%" identified by 'password';
-    \q
+    # mysql -uroot -p -e "create database zabbix character set utf8 collate utf8_bin; grant all privileges on zabbix.* to zabbix@'%' identified by '<!!!!ZABBIX_PASSWORD!!!!>';"
     
     # apt-get source zabbix-server-mysql
     # cd zabbix-*
