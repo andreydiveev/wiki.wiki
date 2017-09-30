@@ -20,8 +20,8 @@ Install:
     
     # mysql -uroot -p
     create database zabbix character set utf8 collate utf8_bin;
-grant all privileges on zabbix.* to zabbix@"%" identified by 'password';
-\q
+    grant all privileges on zabbix.* to zabbix@"%" identified by 'password';
+    \q
     
     # apt-get source zabbix-server-mysql
     # cd zabbix-*
