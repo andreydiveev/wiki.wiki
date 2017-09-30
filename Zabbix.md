@@ -1,17 +1,17 @@
 Ubuntu 14.04 LTS:
 
-    # wget http://repo.zabbix.com/zabbix/2.2/ubuntu/pool/main/z/zabbix-release/zabbix-release_2.2-1+trusty_all.deb
-    # dpkg -i zabbix-release_2.2-1+trusty_all.deb
+    wget http://repo.zabbix.com/zabbix/2.2/ubuntu/pool/main/z/zabbix-release/zabbix-release_2.2-1+trusty_all.deb
+    dpkg -i zabbix-release_2.2-1+trusty_all.deb
 
 Debian 7 (Wheezy):
 
-    # wget http://repo.zabbix.com/zabbix/2.2/debian/pool/main/z/zabbix-release/zabbix-release_2.2-1+wheezy_all.deb
-    # dpkg -i zabbix-release_2.2-1+wheezy_all.deb
+    wget http://repo.zabbix.com/zabbix/2.2/debian/pool/main/z/zabbix-release/zabbix-release_2.2-1+wheezy_all.deb
+    dpkg -i zabbix-release_2.2-1+wheezy_all.deb
 
 Debian 8 (Jessie):
 
-    # wget http://repo.zabbix.com/zabbix/3.0/debian/pool/main/z/zabbix-release/zabbix-release_3.0-1+jessie_all.deb
-    # dpkg -i zabbix-release_3.0-1+jessie_all.deb
+    wget http://repo.zabbix.com/zabbix/3.0/debian/pool/main/z/zabbix-release/zabbix-release_3.0-1+jessie_all.deb
+    dpkg -i zabbix-release_3.0-1+jessie_all.deb
 
 Debian 9 (Stretch):
 
