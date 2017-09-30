@@ -41,7 +41,7 @@ Install:
     # apt-get source zabbix-server-mysql
     # cd zabbix-*
     # cd database/mysql
-    # mysql -uzabbix -p zabbix < schema.sql
+    # cat schema.sql images.sql data.sql | mysql -uzabbix -v -p zabbix
 
 Nginx config:
 
