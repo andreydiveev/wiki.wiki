@@ -5,3 +5,7 @@ Show database size in MB:
     FROM   information_schema.tables 
     GROUP  BY table_schema;
 
+Disable root password on localhost:
+
+    SET PASSWORD FOR 'root'@'localhost' = PASSWORD('');
+
