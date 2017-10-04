@@ -75,3 +75,7 @@ Install Berkeley-DB (5.3.21) on macOS:
     # make
     # make install
 
+Curl JSON-RPC:
+
+    curl --user <username>:<password> --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
