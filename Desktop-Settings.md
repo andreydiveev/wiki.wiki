@@ -17,14 +17,6 @@ Show incoming connections:
 
     # pktstat -n
 
-Print specific line of file (e.g. line 5):
-
-    $ sed -n 5p filename
-
-Replace in all files recursive (via sed):
-
-    find ./ -type f -exec sed -i -e 's/apple/orange/g' {} \;
-
 Show dd progress (e.g. 2GB file):
 
     # dd if=source.img | pv -s 2G | dd of=target.img
