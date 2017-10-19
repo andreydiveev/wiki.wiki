@@ -1,3 +1,7 @@
+Generate random string:
+
+    # head /dev/urandom | tr -dc A-Za-z0-9 | head -c 13 ; echo ''
+
 Compile:
 
     ./configure --without-gui --with-incompatible-bdb
