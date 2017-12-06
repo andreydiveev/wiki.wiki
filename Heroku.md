@@ -11,4 +11,17 @@ Install Debian/Ubuntu:
 
     wget -qO- https://cli-assets.heroku.com/install-ubuntu.sh | sh
 
+Create app:
+
+    cd myapp
+    heroku create
+    git push heroku master
+
+Setup nginx webroot:
+
+    composer require --dev heroku/heroku-buildpack-php
+
+... in `myapp/Procfile`:
+
+    web: vendor/bin/heroku-php-nginx public/
 
