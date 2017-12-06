@@ -25,3 +25,16 @@ Setup nginx webroot:
 
     web: vendor/bin/heroku-php-nginx public/
 
+Git push via ssh-keys:
+
+    heroku keys:add
+    git remote add heroku git@heroku.com:polar-lake-50525.git
+    git push heroku master
+
+Config ssh (~/.ssh/config):
+
+    Host heroku.com
+      HostName heroku.com
+      IdentityFile ~/.ssh/id_rsa
+      IdentitiesOnly yes
+
