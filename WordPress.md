@@ -22,7 +22,7 @@ wp console. Create a new user:
 
     $ wp user create bob bob@example.com --role=author
 
-wp console. Update an existing user.
+wp console. Update an existing user:
 
     $ wp user update 123 --display_name=Mary --user_pass=marypass
 
