@@ -18,3 +18,7 @@ Nginx minimal config (with php7.0-fpm):
         }
     }
 
+wp console. Create a new user:
+
+    $ wp user create bob bob@example.com --role=author
+
