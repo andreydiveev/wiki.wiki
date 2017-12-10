@@ -23,7 +23,7 @@ Setup nginx webroot:
 
 ... in `myapp/Procfile`:
 
-    web: vendor/bin/heroku-php-nginx public/
+    web: vendor/bin/heroku-php-nginx -C nginx_app.conf public/
 
 Git push via ssh-keys:
 
@@ -37,4 +37,14 @@ Config ssh (~/.ssh/config):
       HostName heroku.com
       IdentityFile ~/.ssh/id_rsa
       IdentitiesOnly yes
+
+Lumen nginx_app.conf:
+
+    location / {
+        try_files $uri @rewriteapp;
+    }
+    
+    location @rewriteapp {
+        rewrite ^(.*)$ /index.php$1 last;
+    }
 
