@@ -40,12 +40,24 @@ Config ssh (~/.ssh/config):
 
 Lumen nginx_app.conf:
 
+    index index.php index.html index.htm;
+    
     location / {
-        try_files $uri @rewriteapp;
+        try_files $uri $uri/ /index.php$is_args$args;
     }
     
-    location @rewriteapp {
-        rewrite ^(.*)$ /index.php$1 last;
+    location ~ \.php$ {
+        try_files $uri /index.php =404;
+        fastcgi_pass heroku-fcgi;
+        fastcgi_index index.php;
+        fastcgi_buffers 16 16k;
+        fastcgi_buffer_size 32k;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        include fastcgi_params;
+    }
+    
+    location ~ /\.ht {
+        deny all;
     }
 
 Run command on remote app from local:
