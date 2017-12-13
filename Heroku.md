@@ -48,3 +48,7 @@ Lumen nginx_app.conf:
         rewrite ^(.*)$ /index.php$1 last;
     }
 
+Run command on remote app from local:
+
+    # heroku run php artisan migrate --app my-app-name-12345
+
