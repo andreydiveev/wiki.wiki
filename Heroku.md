@@ -68,3 +68,9 @@ Run command on remote app from local:
 
     # heroku run php artisan migrate --app my-app-name-12345
 
+Git remotes:
+
+Push to multiply remotes:
+
+    # git remote set-url --add origin https://git.heroku.com/weird-name-12345.git
+
