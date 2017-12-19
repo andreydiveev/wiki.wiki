@@ -1,10 +1,3 @@
-Push to multiply remotes:
-
-    # git init
-    # git remote add all git@github.com:akrabat/projectname.git
-    # git remote set-url --add all ssh://example.com/path/to/projectname.git
-    # git push all
-
 Git clone mirror
 
     # git clone --mirror git@example.org:myusername/myrepo.git
