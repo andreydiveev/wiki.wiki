@@ -72,3 +72,11 @@ Multiple git remotes:
 
     # git remote set-url --add origin https://git.heroku.com/weird-name-12345.git
 
+Show remove env vars:
+
+    # heroku config
+
+Set remote env var:
+
+    # heroku config:set MY_VAR=value123
+
