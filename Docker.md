@@ -55,3 +55,7 @@ Net:
 
     # docker run -d --net=host --name=pinba tony2001/pinba
 
+Copy file from container to host machine:
+
+    # docker cp <containerId>:/file/path/within/container /host/path/target
+
