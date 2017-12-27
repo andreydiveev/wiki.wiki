@@ -50,3 +50,8 @@ Installing Docker Compose
 Run Docker Compose (detached)
 
     $ docker-compose up -d
+
+Net:
+
+    # docker run -d --net=host --name=pinba tony2001/pinba
+
