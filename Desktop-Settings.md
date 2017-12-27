@@ -1,4 +1,4 @@
-Generate random string:
+Generate random HEX string:
 
     # xxd -l 16 -p /dev/urandom
 
