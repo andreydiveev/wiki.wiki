@@ -6,6 +6,10 @@ Generate random string:
 
     # head /dev/urandom | tr -dc A-Za-z0-9 | head -c 13 ; echo ''
 
+Remove ppa:
+
+    # sudo add-apt-repository --remove ppa:whatever/ppa
+
 Compile:
 
     ./configure --without-gui --with-incompatible-bdb
