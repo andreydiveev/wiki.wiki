@@ -81,5 +81,5 @@ Curl JSON-RPC:
 
 DASH:
 
-    apt install git build-essential libssl-dev libdb++-dev libboost-all-dev dh-autoreconf
+    apt install git build-essential libssl-dev libdb++-dev libboost-all-dev dh-autoreconf pkg-config
 
