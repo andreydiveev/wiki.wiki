@@ -1,3 +1,13 @@
+Quick agent install (Debian 8):
+
+    wget http://repo.zabbix.com/zabbix/3.0/debian/pool/main/z/zabbix-release/zabbix-release_3.0-1+jessie_all.deb && \
+    dpkg -i zabbix-release_3.0-1+jessie_all.deb && \
+    apt update && apt install zabbix-agent && \
+    export ZABBIX_SERVER_IP="$(dig +short zabbix.example.org)" && \
+    sed -i "s/Server=127.0.0.1/Server=$ZABBIX_SERVER_IP/g" /etc/zabbix/zabbix_agentd.conf && \
+    sed -i "s/ServerActive=127.0.0.1/ServerActive=$ZABBIX_SERVER_IP/g" /etc/zabbix/zabbix_agentd.conf && \
+    service zabbix-agent restart
+
 Ubuntu 14.04 LTS:
 
     wget http://repo.zabbix.com/zabbix/2.2/ubuntu/pool/main/z/zabbix-release/zabbix-release_2.2-1+trusty_all.deb
