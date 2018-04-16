@@ -83,3 +83,7 @@ DASH:
 
     apt install git build-essential libssl-dev libdb++-dev libboost-all-dev dh-autoreconf pkg-config
 
+Compile:
+
+    ./configure --without-gui --with-incompatible-bdb
+    make -j3
