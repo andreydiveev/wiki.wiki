@@ -2,11 +2,6 @@ Remove ppa:
 
     # sudo add-apt-repository --remove ppa:whatever/ppa
 
-Compile:
-
-    ./configure --without-gui --with-incompatible-bdb
-    make -j3
-
 Sudo:
 
     su - www-data -s /bin/bash -c "echo test > /var/www/current/runtime/logs/app.log"
