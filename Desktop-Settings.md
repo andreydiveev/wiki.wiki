@@ -92,10 +92,6 @@ Composer (one command install)
 
     $ curl https://gist.githubusercontent.com/kotchuprik/42e6115b2d1a0e584bbbc4d5ff3124bf/raw/01777a1b152c76d3acac5a26ca420b3c527de21f/install-composer.sh | bash
 
-Download whole site
-
-    $ wget -r -k -l 7 -p -E -nc http://site.com/
-
 Bower
 
     $ npm install -g bower
