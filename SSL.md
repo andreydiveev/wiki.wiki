@@ -1,4 +1,5 @@
 secp256k1: https://jameshfisher.com/2017/04/14/openssl-ecc.html
+https://bitcoin.stackexchange.com/questions/56680/openssl-generate-bitcoin-address
 
 Creating a private key:
 
