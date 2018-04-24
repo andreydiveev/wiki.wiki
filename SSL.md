@@ -1,3 +1,5 @@
+secp256k1: https://jameshfisher.com/2017/04/14/openssl-ecc.html
+
 Creating a private key:
 
     # openssl genrsa -des3 -out private.key 2048
