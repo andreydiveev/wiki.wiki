@@ -6,3 +6,7 @@ Print specific line of file (e.g. line 5):
 
     $ sed -n 5p filename
 
+Replace word in specified file by pattern:
+
+    sed -i "s/apple/banana/g" /path/to/file
+
