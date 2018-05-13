@@ -87,3 +87,8 @@ Compile:
 
     ./configure --without-gui --with-incompatible-bdb
     make -j3
+
+Curl RPC:
+
+    curl --data-binary '{"jsonrpc":"1.0","id":"curltext","method":"getinfo","params":[]}' -H 'content-type:text/plain;' http://rpcuser:rpcpassword@localhost:12345/
+
