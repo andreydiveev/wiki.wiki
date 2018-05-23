@@ -50,6 +50,7 @@ Install:
     # mysql -uroot -p \
         -e "flush privileges;"
     
+    # apt-get install dpkg-dev
     # apt-get source zabbix-server-mysql
     # cd zabbix-*
     # cd database/mysql
