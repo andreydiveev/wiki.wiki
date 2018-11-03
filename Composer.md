@@ -13,3 +13,7 @@ Official installation guide:
     php composer-setup.php
     php -r "unlink('composer-setup.php');"
 
+Add remote repository (packagist-like):
+
+    composer config -g repositories.myrepository composer http://myrepositoryhost/
+
