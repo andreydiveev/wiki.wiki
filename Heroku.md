@@ -64,6 +64,26 @@ Lumen nginx_app.conf:
         deny all;
     }
 
+Running **Laravel** Migrations after Heroku web-hook:
+
+    "scripts": {
+        "post-root-package-install": [
+            "php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "php artisan key:generate"
+        ],
+        "post-install-cmd": [
+            "Illuminate\\Foundation\\ComposerScripts::postInstall",
+            "php artisan optimize",
+            "php artisan migrate --force",
+        ],
+        "post-update-cmd": [
+            "Illuminate\\Foundation\\ComposerScripts::postUpdate",
+            "php artisan optimize"
+        ]
+    },
+
 Run command on remote app from local:
 
     # heroku run php artisan migrate --app my-app-name-12345
