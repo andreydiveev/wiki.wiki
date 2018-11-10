@@ -25,10 +25,6 @@ Setup nginx webroot:
 
     web: vendor/bin/heroku-php-nginx -C nginx_app.conf public/
 
-... in `myapp/Procfile` with logs:
-
-    web: vendor/bin/heroku-php-nginx -C nginx_app.conf -l nginx_error.log -l nginx_access.log public/
-
 Git push via ssh-keys:
 
     heroku keys:add
