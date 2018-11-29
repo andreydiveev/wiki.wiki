@@ -10,7 +10,7 @@ Add host:
 
 Env vars (at .bashrc):
 
-    export RANCHER_ACCESS_KEY=
-    export RANCHER_SECRET_KEY=
-    export RANCHER_URL=
+    export RANCHER_ACCESS_KEY=""
+    export RANCHER_SECRET_KEY=""
+    export RANCHER_URL=""
 
