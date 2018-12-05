@@ -2,6 +2,15 @@ Install docker:
 
     curl https://releases.rancher.com/install-docker/17.12.sh | sh
 
+Installing Docker Compose
+
+    $ curl -L --fail https://github.com/docker/compose/releases/download/1.12.0/run.sh > /usr/local/bin/docker-compose
+    $ sudo chmod +x /usr/local/bin/docker-compose
+
+Run Docker Compose (detached)
+
+    $ docker-compose up -d
+
 Install docker-compose:
 
     sudo curl -L https://github.com/docker/compose/releases/download/1.20.1/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose
@@ -51,15 +60,6 @@ Basic commands
 Run a command in a running container
 
     docker container exec mycontainer ls -la /etc/nginx
-
-Installing Docker Compose
-
-    $ curl -L --fail https://github.com/docker/compose/releases/download/1.12.0/run.sh > /usr/local/bin/docker-compose
-    $ sudo chmod +x /usr/local/bin/docker-compose
-
-Run Docker Compose (detached)
-
-    $ docker-compose up -d
 
 Net:
 
