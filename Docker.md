@@ -1,3 +1,7 @@
+Install docker:
+
+    curl https://releases.rancher.com/install-docker/17.12.sh | sh
+
 Install docker-compose:
 
     sudo curl -L https://github.com/docker/compose/releases/download/1.20.1/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose
