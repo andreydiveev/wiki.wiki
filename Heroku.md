@@ -29,6 +29,14 @@ Dokku specify buildpack:
 
     echo "https://github.com/heroku/heroku-buildpack-php" >> .buildpacks
 
+Dokku plugins install:
+
+    dokku plugin:install https://github.com/dokku/dokku-mysql.git
+
+Dokku create MySQL database:
+
+    dokku mysql:create my-database
+
 Git push via ssh-keys:
 
     heroku keys:add
