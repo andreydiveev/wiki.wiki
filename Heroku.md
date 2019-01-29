@@ -25,6 +25,10 @@ Setup nginx webroot:
 
     web: vendor/bin/heroku-php-nginx -C nginx_app.conf public/
 
+Dokku specify buildpack:
+
+    echo "https://github.com/heroku/heroku-buildpack-php" >> .buildpacks
+
 Git push via ssh-keys:
 
     heroku keys:add
