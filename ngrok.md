@@ -14,8 +14,9 @@ docker-compose.yml :
             - "0.0.0.0:4040:4040"
           environment:
             #- NGROK_AUTH=<>
-            #- NGROK_SUBDOMAIN=<>
+            #- NGROK_SUBDOMAIN=<> # only for paid plans
             #- NGROK_REGION=eu
+            #- NGROK_BINDTLS=true # for enabling HTTPS
             - NGROK_PORT=nginx:80
 
 Alternative way:
