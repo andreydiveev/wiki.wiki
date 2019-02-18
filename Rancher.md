@@ -14,3 +14,16 @@ Env vars (at .bashrc):
     export RANCHER_SECRET_KEY=""
     export RANCHER_URL=""
 
+One-line web-server:
+
+    version: '2'
+    services:
+      php-fpm:
+        image: php:7.1
+        command:
+        - php
+        - -S
+        - 0.0.0.0:8091
+        - /etc/issue
+
+
