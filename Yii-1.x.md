@@ -11,7 +11,11 @@ Nginx config (min):
             index  index.html index.php;
             try_files $uri $uri/ /index.php?$args;
         }
-     
+
+        location ~ ^/(protected|framework|themes/\w+/views) {
+            deny  all;
+        }     
+
         location ~ \.php {
             fastcgi_split_path_info  ^(.+\.php)(.*)$;
     
