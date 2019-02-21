@@ -1,14 +1,14 @@
 PHP:
 
     /**
-     * Accepts binary device_id and returns string device_id in UUID format
+     * Accepts binary digest and returns string digest in UUID format
      *
-     * @param string $deviceId  Binary deviceId
+     * @param string $digest  Binary digest
      *
      * @return string
      */
-    public static function bin2UUID($deviceId){
-        return implode('-', sscanf(bin2hex($deviceId), '%8s%4s%4s%4s%12s'));
+    public static function bin2UUID($digest){
+        return implode('-', sscanf(bin2hex($digest), '%8s%4s%4s%4s%12s'));
     }
 
     /**
