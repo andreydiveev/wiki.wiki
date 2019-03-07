@@ -26,4 +26,7 @@ One-line web-server:
         - 0.0.0.0:8091
         - /etc/issue
 
-
+Rancher Active Proxy:
+* Add catalog in /admin/settings:
+  - Name: rancher-active-proxy
+  - URL: https://github.com/adi90x/rancher-active-proxy.git
