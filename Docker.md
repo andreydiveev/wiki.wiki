@@ -70,3 +70,7 @@ Copy file from container to host machine:
 
     # docker cp <containerId>:/file/path/within/container /host/path/target
 
+Truncate logs:
+
+    truncate -s 0 /var/lib/docker/containers/*/*-json.log
+
