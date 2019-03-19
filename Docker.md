@@ -74,3 +74,6 @@ Truncate logs:
 
     truncate -s 0 /var/lib/docker/containers/*/*-json.log
 
+Get registry pass from ~/.docker/config.json:
+
+    cat ~/.docker/config.json | jq '.auths | to_entries[] | .value.auth' | tr -d '"' | base64 --decode |  awk '{split($0,a,":"); print a[2]}'
