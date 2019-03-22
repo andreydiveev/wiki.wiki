@@ -1,3 +1,11 @@
+Netcat receive:
+
+    nc -l -p 1234 > out.file
+
+Netcat send:
+
+    nc -w 3 <host> 1234 < out.file
+
 PHP upload scribe:
 
 ```php
