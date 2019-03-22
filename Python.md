@@ -13,5 +13,6 @@ cd Python-2.7.15
 ./configure --enable-optimizations
 make altinstall
 python2.7 -V
+# Python 2.7.15
 ```
 
