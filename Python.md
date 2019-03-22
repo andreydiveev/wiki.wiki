@@ -1,4 +1,4 @@
-Python 2.7 on Ubuntu:
+Python 2.7 on Ubuntu/Debian:
 
 ```bash
 apt update
