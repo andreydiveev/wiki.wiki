@@ -4,7 +4,7 @@ Netcat receive:
 
 Netcat send:
 
-    nc -w 3 <host> 1234 < out.file
+    pv out.file | nc -w 3 <host> 1234
 
 PHP upload scribe:
 
