@@ -1,3 +1,11 @@
+Python 2.7 from ppa:
+
+```bash
+add-apt-repository ppa:deadsnakes/ppa
+apt-get update
+apt-get install python2.7
+```
+
 Python 2.7 on Ubuntu/Debian:
 
 ```bash
