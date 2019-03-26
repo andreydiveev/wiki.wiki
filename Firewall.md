@@ -26,3 +26,7 @@ Show rules:
 
     # ufw status
 
+Rules path:
+
+    /lib/ufw/user.rules
+
