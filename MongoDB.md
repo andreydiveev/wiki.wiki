@@ -5,3 +5,10 @@ Dump/restore:
 2. scp -r user@remote:~/location/of/dumpname ./
 3. mongorestore -d dbname dumpname/dbname/ -u username -p password
 ```
+
+Alpine:
+
+```
+apk update
+apk add mongodb-tools
+```
