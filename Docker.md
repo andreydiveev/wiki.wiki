@@ -1,6 +1,6 @@
 Install docker:
 
-    curl https://releases.rancher.com/install-docker/17.12.sh | sh
+    wget -O - get.docker.com | sh
 
 Installing Docker Compose
 
