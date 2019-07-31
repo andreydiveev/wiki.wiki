@@ -1,4 +1,4 @@
-Install:
+Install ([setup swap](https://github.com/andreydiveev/wiki/wiki/SWAP)):
 
     docker run \
         --restart=unless-stopped \
