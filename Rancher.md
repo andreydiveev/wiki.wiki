@@ -6,7 +6,7 @@ Start with Let's Encrypt (RancherActiveProxy):
 
     docker run -d --restart=unless-stopped -p 8080:8080 --name=rancher-server -l rap.host=admin.foo.com -l rap.port=8080 -l rap.le_host=admin.foo.com -l rap.le_email=foo@bar.com -l io.rancher.container.pull_image=always rancher/server
 
-Start with external MySQL as a volume (directory):
+**Start with external MySQL as a volume (directory):**
 
     docker run -d --restart=unless-stopped --name=rancher-server -v /opt/rancher-mysql:/var/lib/mysql rancher/server
 
