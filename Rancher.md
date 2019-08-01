@@ -11,17 +11,9 @@ Install ([setup swap](https://github.com/andreydiveev/wiki/wiki/SWAP)):
         -v /opt/rancher-mysql:/var/lib/mysql \
         -d -p 8080:8080 rancher/server
 
-Install (Warning! No LE, No external MySQL!):
+Install rancher-compose:
 
-    docker run -d --restart=unless-stopped --name=rancher-server rancher/server
-
-Start with Let's Encrypt (RancherActiveProxy):
-
-    docker run -d --restart=unless-stopped -p 8080:8080 --name=rancher-server -l rap.host=admin.foo.com -l rap.port=8080 -l rap.le_host=admin.foo.com -l rap.le_email=foo@bar.com -l io.rancher.container.pull_image=always rancher/server
-
-**Start with external MySQL as a volume (directory):**
-
-    docker run -d --restart=unless-stopped --name=rancher-server -v /opt/rancher-mysql:/var/lib/mysql rancher/server
+    wget -O - https://github.com/rancher/rancher-compose/releases/download/v0.12.5/rancher-compose-linux-amd64-v0.12.5.tar.gz 
 
 Add host:
 
