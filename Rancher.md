@@ -43,3 +43,19 @@ Rancher Active Proxy:
 * Add catalog in /admin/settings:
   - Name: rancher-active-proxy
   - URL: https://github.com/adi90x/rancher-active-proxy.git
+
+Options of `rancher-compose ...`:
+```
+-p, --project-name : Specify an alternate project name (default: directory name)
+-f, --file : Specify an alternate compose file (default: docker-compose.yml) [$COMPOSE_FILE]
+-e, --env-file : Specify a file from which to read environment variables
+```
+
+Options of `rancher-compose up ...`:
+```
+-u, --upgrade, --recreate : Upgrade if service has changed
+-c, --confirm-upgrade : Confirm that the upgrade was success and delete old containers
+-d : Do not block and log
+-p, --pull : Before doing the upgrade do an image pull on all hosts that have the image already
+
+```
