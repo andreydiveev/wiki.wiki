@@ -49,6 +49,9 @@ Options of `rancher-compose ...`:
 -p, --project-name : Specify an alternate project name (default: directory name)
 -f, --file : Specify an alternate compose file (default: docker-compose.yml) [$COMPOSE_FILE]
 -e, --env-file : Specify a file from which to read environment variables
+--url : Specify the Rancher API endpoint URL [$RANCHER_URL]
+--access-key : Specify Rancher API access key [$RANCHER_ACCESS_KEY]
+--secret-key : Specify Rancher API secret key [$RANCHER_SECRET_KEY]
 ```
 
 Options of `rancher-compose up ...`:
