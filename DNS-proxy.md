@@ -1,3 +1,4 @@
+```yaml
 version: '2'
 services:
   dns:
@@ -10,3 +11,4 @@ services:
     labels:
       io.rancher.container.pull_image: always
       io.rancher.container.requested_ip: 10.42.100.100
+```
