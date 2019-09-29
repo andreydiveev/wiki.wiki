@@ -8,6 +8,7 @@ network:
      addresses:
        - 9.0.0.9/24
        - 10.0.0.10/24
+     # gateway unset, since we configure routes below
      #gateway4: 9.0.0.1
      #gateway4: 10.0.0.1
      routes:
