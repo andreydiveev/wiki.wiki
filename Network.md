@@ -1,0 +1,20 @@
+/etc/netplan/01-netcfg.yaml
+```yaml
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    enp3s0:
+     addresses:
+       - 9.0.0.9/24
+       - 10.0.0.10/24
+     #gateway4: 9.0.0.1
+     #gateway4: 10.0.0.1
+     routes:
+       - to: 0.0.0.0/0
+         via: 9.0.0.1
+         metric: 100
+       - to: 0.0.0.0/0
+         via: 10.0.0.1
+         metric: 100
+```
