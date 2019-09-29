@@ -4,7 +4,7 @@ network:
   version: 2
   renderer: networkd
   ethernets:
-    enp3s0:
+    enp1:
      addresses:
        - 9.0.0.9/24
        - 10.0.0.10/24
