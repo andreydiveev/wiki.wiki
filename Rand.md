@@ -1,3 +1,8 @@
+pwgen:
+```
+pwgen -s 60 1
+```
+
 Generate random HEX string:
 
     # xxd -l 16 -p /dev/urandom
