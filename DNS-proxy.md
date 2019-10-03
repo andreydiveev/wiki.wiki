@@ -5,8 +5,9 @@ services:
     image: carlsverre/damn-simple-dns-proxy
     stdin_open: true
     dns:
-    # replace to actual ip
+    # list of resolving servers
     - xxx.xxx.xxx.xxx
+    - example.org
     tty: true
     labels:
       io.rancher.container.pull_image: always
