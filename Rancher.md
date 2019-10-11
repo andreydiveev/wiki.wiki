@@ -11,6 +11,16 @@ Install ([setup swap](https://github.com/andreydiveev/wiki/wiki/SWAP)):
         -v /opt/rancher-mysql:/var/lib/mysql \
         -d -p 8080:8080 rancher/server
 
+Internal:
+```
+docker run \
+    --restart=unless-stopped \
+    --name=rancher-server \
+    -l io.rancher.container.pull_image=always \
+    -v /opt/rancher-mysql:/var/lib/mysql \
+    -d -p 10.42.0.1:8080:8080 rancher/server
+```
+
 Install rancher-compose:
 
     wget -O - https://github.com/rancher/rancher-compose/releases/download/v0.12.5/rancher-compose-linux-amd64-v0.12.5.tar.gz 
