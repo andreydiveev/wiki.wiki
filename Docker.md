@@ -8,7 +8,7 @@ Installing Docker Compose
     chmod +x /usr/local/bin/docker-compose
     docker-compose --version
 
-Stop and remove all containers:
+[Stop and remove all containers:](#stop-and-remove-all-containers)
 ```
 docker container stop $(docker container ls -aq)
 docker container rm $(docker container ls -aq)
