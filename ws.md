@@ -1,6 +1,6 @@
 Tail file to ws:
 ```
-websocketd --port 1234 tail -f /path/to/file
+websocketd --port 1234 tail -f /var/log/syslog
 ```
 
 Client:
