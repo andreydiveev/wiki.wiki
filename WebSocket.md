@@ -20,7 +20,7 @@ Client:
   }
 
   // setup websocket with callbacks
-  var ws = new WebSocket('ws://cs01-1.bestchain.info:1235/');
+  var ws = new WebSocket('ws://localhost:1234/');
   ws.onopen = function() {
     log('CONNECT');
   };
