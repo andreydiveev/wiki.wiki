@@ -1,5 +1,6 @@
-secp256k1 pub key (not an address):
-https://en.bitcoin.it/wiki/Technical_background_of_version_1_Bitcoin_addresses
+secp256k1 pub key (not an address): \
+https://en.bitcoin.it/wiki/Technical_background_of_version_1_Bitcoin_addresses \
+https://en.bitcoin.it/wiki/Secp256k1
 ```php
 <?php
 
