@@ -101,10 +101,10 @@ function convBase($numberInput, $fromBaseInput, $toBaseInput)
 
 $PublicKey = EccMultiply($GPoint, $privateKey);
 
-$prefixCompressed = "02";
+$xHex = convBase(strtoupper($PublicKey[0]), "0123456789", "0123456789ABCDEF"); // 36422191471907241029883925342251831624200921388586025344128047678873736520530
+$yHex = convBase(strtoupper($PublicKey[1]), "0123456789", "0123456789ABCDEF"); // 20277110887056303803699431755396003735040374760118964734768299847012543114150
 $prefixUncompressed = "04";
-$xHex = convBase(strtoupper($PublicKey[0]), "0123456789", "0123456789ABCDEF");
-$yHex = convBase(strtoupper($PublicKey[1]), "0123456789", "0123456789ABCDEF");
+$prefixCompressed = gmp_mod($PublicKey[1], 2) == 0 ? "02" : "03"; // y is odd or even
 
 // private Key:               18e14a7b6a307f426a94f8114701e7c8e774e7f9a47e2c2035db29a206321725
 // public Key (compressed):   0250863AD64A87AE8A2FE83C1AF1A8403CB53F53E486D8511DAD8A04887E5B2352
