@@ -15,6 +15,11 @@ docker container stop $(docker container ls -aq)
 docker container rm $(docker container ls -aq)
 ```
 
+Purging All Unused or Dangling Images, Containers, Volumes, and Networks:
+```
+docker system prune -a
+```
+
 Run Docker Compose (detached)
 
     docker-compose up -d
