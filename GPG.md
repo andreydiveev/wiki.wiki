@@ -1,14 +1,19 @@
-Bin to Hex:
-```
-xxd -p gpg-private-key.asc > gpg-private-key.asc.hex
-```
-
 Hex to Bin:
 ```
 xxd -r -p gpg-private-key.asc.hex > gpg-private-key.asc
 ```
 
+Bin to Hex:
+```
+xxd -p gpg-private-key.asc > gpg-private-key.asc.hex
+```
+
 Gen key:
 ```
 gpg --gen-key
+```
+
+Export key to file:
+```
+gpg --export-secret-keys "EMAIL_HERE" > gpg-private-key.asc
 ```
