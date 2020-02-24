@@ -18,6 +18,11 @@ Export key to file:
 gpg --export-secret-keys "EMAIL_HERE" > gpg-private-key.asc
 ```
 
+Import key from file:
+```
+gpg --import gpg-private-key.asc
+```
+
 List keys:
 ```
 gpg --list-keys
