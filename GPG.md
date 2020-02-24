@@ -10,7 +10,7 @@ xxd -p gpg-private-key.asc > gpg-private-key.asc.hex
 
 Gen key:
 ```
-gpg --gen-key
+gpg --full-gen-key
 ```
 
 Export key to file:
