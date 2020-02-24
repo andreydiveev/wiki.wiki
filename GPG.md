@@ -32,3 +32,13 @@ List keys:
 ```
 gpg --list-keys
 ```
+
+Delete private key:
+```
+gpg --delete-secret-keys "USERNAME_HERE"
+```
+
+Delete key from keyring:
+```
+gpg --delete-key "USERNAME_HERE"
+```
