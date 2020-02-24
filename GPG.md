@@ -23,6 +23,11 @@ Import key from file:
 gpg --import gpg-private-key.asc
 ```
 
+Derive key:
+```
+gpg --armor --export "EMAIL_HERE" > KEY.gpg
+```
+
 List keys:
 ```
 gpg --list-keys
