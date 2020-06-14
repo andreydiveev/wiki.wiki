@@ -1,3 +1,8 @@
+Build .deb file:
+```
+dpkg-deb --build my-dir
+```
+
 Add to .deb to repo:
 ```
 dpkg-scanpackages --multiversion . > Packages
