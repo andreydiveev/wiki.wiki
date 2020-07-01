@@ -3,6 +3,11 @@ pwgen:
 pwgen -s 60 1
 ```
 
+Openssl random hex:
+```
+openssl rand -hex 32
+```
+
 Generate random HEX string:
 
     # xxd -l 16 -p /dev/urandom
