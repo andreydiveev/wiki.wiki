@@ -33,3 +33,39 @@ Client:
     sed -i "s/my-server-1/vpn.example.com/g" client.conf
     reboot
 
+Docker:
+
+```
+version: '2'
+services:
+  openvpn:
+    privileged: true
+    image: mdns/rancher-openvpn
+    environment:
+      AUTH_HTTPBASIC_URL: https://api.github.com/user
+      AUTH_METHOD: httpbasic
+      CERT_CITY: MOSCOW
+      CERT_COUNTRY: RU
+      CERT_EMAIL: admin@example.org
+      CERT_ORG: ACME
+      CERT_OU: RU
+      CERT_PROVINCE: RU
+      OPENVPN_EXTRACONF: push "dhcp-option DOMAIN rancher.internal"
+      PUSHDNS: 169.254.169.250
+      PUSHSEARCH: rancher.internal
+      REMOTE_IP: 123.123.123.123
+      REMOTE_PORT: '1194'
+      ROUTE_NETMASK: 255.255.0.0
+      ROUTE_NETWORK: 10.42.0.0
+      VPNPOOL_CIDR: '24'
+      VPNPOOL_NETWORK: 192.168.42.0
+    stdin_open: true
+    volumes:
+    - /opt/data/openvpn:/etc/openvpn
+    tty: true
+    ports:
+    - 1194:1194/tcp
+    labels:
+      host: webapp
+      io.rancher.container.pull_image: always
+```
