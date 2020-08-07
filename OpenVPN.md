@@ -33,7 +33,7 @@ Client:
     sed -i "s/my-server-1/vpn.example.com/g" client.conf
     reboot
 
-Docker (using without Rancher):
+Docker:
 
 ```
 version: '2'
@@ -41,6 +41,7 @@ services:
 
   mysql:
     image: mysql
+    # option `network_mode` only for using without Rancher
     # assign to IP 192.168.42.1, no longer available by FQDN `mysql`
     network_mode: service:openvpn
 
