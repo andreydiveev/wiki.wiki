@@ -38,6 +38,12 @@ Docker:
 ```
 version: '2'
 services:
+
+  mysql:
+    image: mysql
+    # assign to IP 192.168.42.1, no longer available by FQDN `mysql`
+    network_mode: service:openvpn
+
   openvpn:
     privileged: true
     image: mdns/rancher-openvpn
