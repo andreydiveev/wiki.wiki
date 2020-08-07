@@ -33,7 +33,7 @@ Client:
     sed -i "s/my-server-1/vpn.example.com/g" client.conf
     reboot
 
-Docker:
+### Docker:
 
 ```
 version: '2'
