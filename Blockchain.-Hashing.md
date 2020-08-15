@@ -1,7 +1,7 @@
 
 Block:
 https://en.bitcoin.it/wiki/Block_hashing_algorithm
-```
+```php
 <?
   //This reverses and then swaps every other char
   function SwapOrder($in){
