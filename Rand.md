@@ -12,6 +12,15 @@ Generate random HEX string:
 
     # xxd -l 16 -p /dev/urandom
 
+ASCII:
+```
+cat /dev/urandom \
+| tr -dc 'a-zA-Z0-9-_!@#$%^&*()_+{}|:<>?=' \
+| fold -w 32 \
+| grep -i '[!@#$%^&*()_+{}|:<>?=]' \
+| head -n 1
+```
+
 Base58:
 
     head /dev/urandom | tr -dc 123456789abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ | head -c 40 ; echo ''
