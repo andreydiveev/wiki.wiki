@@ -2,7 +2,7 @@ SWAP setup:
 
 ```bash
 mkdir -p /var/cache/swap/ && \
-dd if=/dev/zero of=/var/cache/swap/swapfile bs=1M count=4096 && \
+dd if=/dev/zero of=/var/cache/swap/swapfile bs=1M count=4096 status=progress && \
 mkswap /var/cache/swap/swapfile && \
 chmod 600 /var/cache/swap/swapfile && \
 swapon /var/cache/swap/swapfile && \
