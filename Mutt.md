@@ -2,8 +2,8 @@ Receiving via IMAP:
 ```
 # .muttrc
 
-set imap_user = username@yandex.ru
-set imap_pass = password
+set imap_user = myusername@yandex.ru
+set imap_pass = mypassword
 
 set sort_aux = reverse-date-received
 set sort = threads
