@@ -1,3 +1,12 @@
+Git delete tag:
+```
+#remote
+git push origin :refs/tags/1.0.0
+
+#local
+git tag 1.0.0
+```
+
 Git clone mirror
 
     # git clone --mirror git@example.org:myusername/myrepo.git
