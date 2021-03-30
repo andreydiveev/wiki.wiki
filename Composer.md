@@ -2,6 +2,11 @@ Install:
 
     wget -O - https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
 
+Curl:
+```
+curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
+```
+
 Custom json:
 
     # COMPOSER=custom-composer.json composer install
