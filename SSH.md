@@ -1,3 +1,8 @@
+Remove from known_hosts:
+```sh
+ssh-keygen -R mydomain
+```
+
 ~/.ssh/config:
 ```
 Host *
