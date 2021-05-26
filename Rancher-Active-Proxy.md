@@ -22,7 +22,6 @@ services:
       io.rancher.container.pull_image: always
 
 ```
-
 ```
 version: '2'
 services:
@@ -31,4 +30,22 @@ services:
     labels:
       rap.le_host: example.org
       rap.host: example.org
+```
+---
+Optional (for different stacks):
+```
+...
+  Rancher-Active-Proxy:
+    ...
+    environment:
+      ...
+      RAP_NAME: rap01
+```
+```
+...
+  web:
+    ...
+    labels:
+      ...
+      rap.name: rap01
 ```
