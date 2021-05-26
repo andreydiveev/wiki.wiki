@@ -12,7 +12,7 @@ services:
     stdin_open: true
     volumes:
     - /opt/rancher-active-proxy/htpasswd:/etc/nginx/htpasswd
-    - /opt/rancher-active-proxy/conf.d:/etc/nginx/conf.d
+    - /opt/rancher-active-proxy/vhost.d:/etc/nginx/vhost.d
     - /opt/rancher-active-proxy/letsencrypt:/etc/letsencrypt
     tty: true
     ports:
