@@ -29,7 +29,7 @@ Add host:
 
     apt update
     apt install curl
-    curl https://releases.rancher.com/install-docker/17.12.sh | sh
+    curl https://releases.rancher.com/install-docker/18.09.sh | sh
 
 Env vars (at .bashrc):
 
