@@ -1,7 +1,7 @@
 ```yaml
 version: '2'
 services:
-  Rancher-Active-Proxy:
+  rancher-active-proxy:
     image: adi90x/rancher-active-proxy
     environment:
       CRON: 0 2 * * *
@@ -12,7 +12,7 @@ services:
     stdin_open: true
     volumes:
     - /opt/rancher-active-proxy/htpasswd:/etc/nginx/htpasswd
-    - /opt/rancher-active-proxy/vhost.d:/etc/nginx/vhost.d
+    - /opt/rancher-active-proxy/conf.d:/etc/nginx/conf.d
     - /opt/rancher-active-proxy/letsencrypt:/etc/letsencrypt
     tty: true
     ports:
@@ -35,7 +35,7 @@ services:
 Optional (for different stacks):
 ```
 ...
-  Rancher-Active-Proxy:
+  rancher-active-proxy:
     ...
     environment:
       ...
