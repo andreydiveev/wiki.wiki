@@ -47,5 +47,5 @@ Optional (for different stacks):
     ...
     labels:
       ...
-      rap.name: rap01
+      rap.rap_name: rap01
 ```
