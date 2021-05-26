@@ -89,3 +89,8 @@ Truncate logs:
 Get registry pass from ~/.docker/config.json:
 
     cat ~/.docker/config.json | jq '.auths | to_entries[] | .value.auth' | tr -d '"' | base64 --decode |  awk '{split($0,a,":"); print a[2]}'
+
+One-line web-server:
+```bash
+docker run -p 80:80 php:7.4 php -S 0.0.0.0:80 /etc/issue
+```
