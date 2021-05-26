@@ -22,3 +22,13 @@ services:
       io.rancher.container.pull_image: always
 
 ```
+
+```
+version: '2'
+services:
+  web:
+    ...
+    labels:
+      rap.le_host: example.org
+      rap.host: example.org
+```
