@@ -1,4 +1,4 @@
-Install ([setup swap](https://github.com/andreydiveev/wiki/wiki/SWAP)):
+Install ([setup swap](https://github.com/andreydiveev/wiki/wiki/SWAP); Debian 9.x required):
 
     docker run \
         --restart=unless-stopped \
