@@ -1,11 +1,11 @@
-pwgen:
-```
-pwgen -s 60 1
-```
-
 pwgen special characters:
 ```
 pwgen -sy 20 1
+```
+
+pwgen:
+```
+pwgen -s 60 1
 ```
 
 Openssl random hex:
