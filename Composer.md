@@ -22,3 +22,15 @@ Add remote repository (packagist-like):
 
     composer config -g repositories.myrepository composer http://myrepositoryhost/
 
+Flags example:
+```
+php -d memory_limit=-1 /usr/local/bin/composer install \
+        --no-ansi \
+        --prefer-dist \
+        --no-interaction \
+        --no-progress \
+        --no-scripts \
+        --no-autoloader \
+        --working-dir \
+            /var/www/project-dir
+```
