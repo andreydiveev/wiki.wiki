@@ -4,7 +4,7 @@ Git delete tag:
 git push origin :refs/tags/1.0.0
 
 #local
-git tag 1.0.0
+git tag -d 1.0.0
 ```
 
 Git clone mirror
