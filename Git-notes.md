@@ -1,8 +1,13 @@
+Add submodule:
+```
+git submodule add <remote_url> <destination_folder>
+```
+
 Install submodules:
 ```
-git submodule init
-git submodule update --recursive -f --checkout
-git pull && git submodule foreach "git checkout master && git pull"
+git submodule init &&
+git submodule update --recursive -f --checkout &&
+git pull && git submodule foreach "git checkout master && git pull" &&
 git submodule foreach --recursive git pull
 ```
 
