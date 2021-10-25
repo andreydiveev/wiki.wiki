@@ -20,6 +20,11 @@ Purging All Unused or Dangling Images, Containers, Volumes, and Networks:
 docker system prune -a
 ```
 
+Remove all volumes:
+```
+docker volume rm $(docker volume ls -q)
+```
+
 Run Docker Compose (detached)
 
     docker-compose up -d
