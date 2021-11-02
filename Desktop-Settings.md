@@ -1,3 +1,8 @@
+Drivers:
+```
+sudo ubuntu-drivers devices
+```
+
 Remove ppa:
 
     # sudo add-apt-repository --remove ppa:whatever/ppa
