@@ -1,3 +1,8 @@
+Screenshot:
+```
+sudo apt install deepin-screenshot
+```
+
 Drivers:
 ```
 sudo ubuntu-drivers devices
