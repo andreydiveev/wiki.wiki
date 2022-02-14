@@ -1,3 +1,8 @@
+Graph:
+```
+git log --graph --decorate --oneline
+```
+
 Add submodule:
 ```
 git submodule add <remote_url> <destination_folder>
