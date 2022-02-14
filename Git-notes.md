@@ -1,3 +1,8 @@
+Disable pager:
+```
+git --no-pager <subcommand> <options>
+```
+
 Graph:
 ```
 git log --graph --decorate --oneline
