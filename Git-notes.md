@@ -1,3 +1,18 @@
+Create patch:
+```
+git diff > my-changes.patch
+```
+
+Apply patch:
+```
+git apply my-changes.patch
+```
+
+Revert patch:
+```
+git apply -R my-changes.patch
+```
+
 Disable pager:
 ```
 git --no-pager <subcommand> <options>
