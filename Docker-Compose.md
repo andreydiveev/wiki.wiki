@@ -1,3 +1,8 @@
+Run one command separately:
+```
+docker-compose run --rm --no-deps myservicename sh -lc 'path/to/bin --my-arg'
+```
+
 Multicommand:
 ```yml
 version: '2'
