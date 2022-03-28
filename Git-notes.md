@@ -3,6 +3,11 @@ Reset all uncommited changes:
 git checkout -- .
 ```
 
+Remove all untracked files:
+```
+git clean -f
+```
+
 ---
 Create patch:
 ```
