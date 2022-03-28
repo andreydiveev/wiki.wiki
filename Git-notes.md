@@ -3,9 +3,9 @@ Reset all uncommited changes:
 git checkout -- .
 ```
 
-Remove all untracked files:
+Remove all untracked files and directories:
 ```
-git clean -f
+git clean -fd
 ```
 
 ---
