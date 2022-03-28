@@ -3,6 +3,7 @@ Reset all uncommited changes:
 git checkout -- .
 ```
 
+---
 Create patch:
 ```
 git diff > my-changes.patch
@@ -17,6 +18,7 @@ Revert patch:
 ```
 git apply -R my-changes.patch
 ```
+---
 
 Disable pager:
 ```
