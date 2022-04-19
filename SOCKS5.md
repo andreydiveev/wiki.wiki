@@ -9,7 +9,7 @@ On local machine:
 `-N` : do not call remote command\
 `-D` : local port
 ```bash
-ssh -f -C2qTnN -D 8123 user@remote-host
+ssh -C2qTnN -D 8123 user@remote-host
 ```
 
 Chrome ext:
