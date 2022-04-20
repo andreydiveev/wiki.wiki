@@ -8,6 +8,12 @@ Installing Docker Compose
     chmod +x /usr/local/bin/docker-compose && \
     docker-compose --version
 
+Disable sudo:
+```
+sudo gpasswd -a $USER docker
+newgrp docker
+```
+
 [#](#stop-and-remove-all-containers)
 Stop and remove all containers:
 ```
