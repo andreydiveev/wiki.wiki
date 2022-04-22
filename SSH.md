@@ -16,5 +16,14 @@ Disable login by password (edit `/etc/ssh/sshd_config` and `service ssh restart`
 
 Port forwarding:
 
-    ssh -L 3307:127.0.0.1:3306 user@remote
+`3307` : local port\
+`3306` : destination port\
+`-N` : not execute a remote command (no shell)\
+`-L` : defines port-forwarding\
+`-f` : go to blackground\
+`user@remote` : proxy host\
+`127.0.0.1` : destination host
 
+```
+ssh -N user@remote -L 3307:127.0.0.1:3306
+```
