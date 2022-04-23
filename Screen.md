@@ -14,7 +14,7 @@ Run named session in background:
 
     # screen -dmS scriptname /path/to/srcipt.sh
 
-Return to names session:
+Return to named session:
 
     # screen -r striptname
 
