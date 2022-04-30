@@ -16,4 +16,8 @@ Chrome ext:
 
 https://chrome.google.com/webstore/detail/proxy-helper/mnloefcpaepkpmhaoipjkpikbnkmbnic
 
+Chrome ext repo:
+
+https://github.com/henices/Chrome-proxy-helper
+
 Settings: `SOCKS5 localhost 8123`
