@@ -10,6 +10,7 @@ Installing Docker Compose
 
 Disable sudo:
 ```
+sudo groupadd docker
 sudo gpasswd -a $USER docker
 newgrp docker
 ```
