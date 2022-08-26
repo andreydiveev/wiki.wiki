@@ -4,7 +4,7 @@ Install docker:
 
 Installing Docker Compose
 
-    wget -O - https://github.com/docker/compose/releases/download/1.29.2/run.sh > /usr/local/bin/docker-compose && \
+    wget -O - https://github.com/docker/compose/releases/download/2.10.1/run.sh > /usr/local/bin/docker-compose && \
     chmod +x /usr/local/bin/docker-compose && \
     docker-compose --version
 
