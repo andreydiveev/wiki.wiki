@@ -165,7 +165,9 @@ Get serve
     $ git remote add origin git@gitserver:/opt/git/project.git
 
 [Git stash](http://git-scm.com/book/ru/v1/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B-Git-%D0%9F%D1%80%D1%8F%D1%82%D0%B0%D0%BD%D1%8C%D0%B5) 
-
-    $ git stash list
-    $ git stash drop
-    $ git stash drop stash@{0} 
+```
+git stash list
+git stash clear
+git stash drop
+git stash drop stash@{0} 
+```
