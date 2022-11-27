@@ -1,3 +1,8 @@
+Agent forwarding:
+```sh
+ssh -A user@host
+```
+
 Show loaded keys:
 ```sh
 ssh-add -l
