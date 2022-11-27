@@ -1,3 +1,13 @@
+Show loaded keys:
+```sh
+ssh-add -l
+```
+
+Add key to agent:
+```sh
+ssh-add ~/.ssh/id_rsa
+```
+
 Remove from known_hosts:
 ```sh
 ssh-keygen -R mydomain
