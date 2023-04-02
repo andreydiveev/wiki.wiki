@@ -37,7 +37,7 @@ git log --graph --decorate --oneline
 ---
 Add submodule:
 ```
-git submodule add <remote_url> <destination_folder>
+git submodule add -b master <remote_url> <destination_folder>
 ```
 
 Install submodules:
