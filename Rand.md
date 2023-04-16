@@ -1,3 +1,8 @@
+random with special chars:
+```
+< /dev/urandom tr -dc _A-Za-z0-9\!\@\#\$\%\^\&\*\(\)-+= | head -c20; echo
+```
+
 pwgen special characters:
 ```
 pwgen -sy 20 1
