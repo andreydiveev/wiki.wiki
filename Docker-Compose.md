@@ -1,3 +1,10 @@
+Install:
+```sh
+sudo curl -L "https://github.com/docker/compose/releases/download/v2.3.3/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose && \
+sudo chmod +x /usr/local/bin/docker-compose && \
+docker-compose --version
+```
+
 Run one command separately:
 ```
 docker-compose run --rm --no-deps myservicename sh -lc 'path/to/bin --my-arg'
