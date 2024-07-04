@@ -1,3 +1,8 @@
+Show public key:
+```sh
+ssh-keygen -y -f id_rsa
+```
+
 Install server:
 ```sh
 apt install openssh-server
