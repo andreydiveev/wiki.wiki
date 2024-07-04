@@ -1,3 +1,10 @@
+Install server:
+```sh
+apt install openssh-server
+systemctl enable ssh
+ufw allow ssh
+```
+
 Agent forwarding:
 ```sh
 ssh -A user@host
