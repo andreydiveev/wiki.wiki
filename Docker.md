@@ -8,6 +8,13 @@ Installing Docker Compose
     chmod +x /usr/local/bin/docker-compose && \
     docker-compose --version
 
+Installing Docker Compose (arm64):
+```sh
+wget "https://github.com/docker/compose/releases/download/v2.22.0/docker-compose-linux-aarch64" -O /usr/local/bin/docker-compose && \
+chmod +x /usr/local/bin/docker-compose && \
+docker-compose --version
+```
+
 Disable sudo:
 ```
 sudo groupadd docker
