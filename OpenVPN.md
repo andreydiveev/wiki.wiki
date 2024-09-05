@@ -2,7 +2,7 @@ Panel: https://github.com/kleberbaum/docker-openvpn-web-ui
 
 Server:
 
-    apt-get install openvpn ufw
+    apt-get install openvpn ufw easy-rsa
     cd /etc/openvpn/ && make-cadir easy-rsa
     cd /etc/openvpn/easy-rsa
     ln -s openssl-1.0.0.cnf openssl.cnf
