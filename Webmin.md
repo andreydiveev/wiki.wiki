@@ -17,3 +17,8 @@ sudo ufw allow 10000/tcp
 sudo ufw enable
 sudo ufw status verbose
 ```
+
+Fail2ban:
+```sh
+# ...
+```
