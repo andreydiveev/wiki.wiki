@@ -2,7 +2,7 @@ Install docker:
 
     wget -O - get.docker.com | sh
 
-Installing Docker Compose
+Installing Docker Compose (amd64):
 
     wget -O - https://github.com/docker/compose/releases/download/1.29.2/run.sh > /usr/local/bin/docker-compose && \
     chmod +x /usr/local/bin/docker-compose && \
