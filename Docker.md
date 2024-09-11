@@ -22,6 +22,11 @@ sudo gpasswd -a $USER docker
 newgrp docker
 ```
 
+Summary:
+```sh
+docker system df
+```
+
 [#](#stop-and-remove-all-containers)
 Stop and remove all containers:
 ```
