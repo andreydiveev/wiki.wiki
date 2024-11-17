@@ -1,9 +1,14 @@
 Install GitLab CE (Omnibus):
 ```sh
+# Deps
 apt-get update
-apt-get install -y curl openssh-server ca-certificates perl
+apt-get install -y curl openssh-server ca-certificates tzdata perl
+apt install -y postfix
 
-curl https://packages.gitlab.com/install/repositories/gitlab/gitlab-ee/script.deb.sh | bash
+# Add repo
+curl -fsSL https://packages.gitlab.com/install/repositories/gitlab/gitlab-ce/script.deb.sh | bash
+
+# Install
 EXTERNAL_URL="https://gitlab.example.com" apt-get install gitlab-ce
 ```
 
