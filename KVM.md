@@ -120,4 +120,40 @@ Access to VM console from host (for Ubuntu guest!):
     host# virsh start myguest
     host# virsh console myguest
 
+
+
+Fixed IP for VM by MAC (DHCP):
+```sh
+# edit network settings
+sudo virsh net-edit default
+```
+
+```xml
+<network>
+  <name>default</name>
+  <uuid>...</uuid>
+  <forward mode='nat'/>
+  <bridge name='virbr0' stp='on' delay='0'/>
+  <mac address='52:54:00:11:22:33'/>
+  <ip address='192.168.122.1' netmask='255.255.255.0'>
+    <dhcp>
+      <range start='192.168.122.2' end='192.168.122.254'/>
+      <host mac='52:54:00:11:22:33' name='vm1' ip='192.168.122.100'/>
+    </dhcp>
+  </ip>
+</network>
+```
+
+```sh
+# restart network
+virsh net-destroy default
+virsh net-start default
+
+# restart vm
+virsh shutdown vm1
+virsh start vm1
+
+# check ip
+virsh domifaddr vm1
+```
  
