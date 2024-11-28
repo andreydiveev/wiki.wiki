@@ -30,3 +30,18 @@ Rules path:
 
     /lib/ufw/user.rules
 
+IPv4 forwarding:
+```
+# enable
+sudo sysctl -w net.ipv4.ip_forward=1
+
+# disable
+sudo sysctl -w net.ipv4.ip_forward=1
+
+# change permanently
+# net.ipv4.ip_forward=1
+sudo mcedit /etc/sysctl.conf
+
+# apply
+sudo sysctl -p
+```
