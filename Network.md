@@ -1,3 +1,8 @@
+Check traffic on if and port:
+```sh
+tcpdump -i eth0 port 80
+```
+
 Disable ipv6:
 ```sh
 sysctl -w net.ipv6.conf.all.disable_ipv6=1
