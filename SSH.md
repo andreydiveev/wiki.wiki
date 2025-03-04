@@ -3,6 +3,11 @@ Show public key:
 ssh-keygen -y -f id_rsa
 ```
 
+Add to known_hosts:
+```sh
+ssh-keyscan -H your.server.com >> ~/.ssh/known_hosts
+```
+
 Install server:
 ```sh
 apt install openssh-server
