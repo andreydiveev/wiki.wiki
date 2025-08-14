@@ -8,6 +8,12 @@ Remove all untracked files and directories:
 git clean -fd
 ```
 
+Set default editor:
+```sh
+git config --global core.editor "mcedit"
+git config --global --get core.editor
+```
+
 ---
 Create patch:
 ```
