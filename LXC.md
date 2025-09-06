@@ -22,3 +22,8 @@ lxc image list images:
 ```sh
 lxc images list images:ubuntu
 ```
+
+Список всх доступных образов конкретного дистрибутива и его версии:
+```sh
+lxc images list images:debian/12
+```
