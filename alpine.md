@@ -3,9 +3,14 @@ Update:
 apk update
 ```
 
-Install podman:
+Install docker:
 ```sh
-apk add podman
+apk add docker
+service docker start
+rc-update add docker boot
+apk add docker-compose
+# docker ps
+# docker compose ps
 ```
 
 Install make:
