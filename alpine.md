@@ -3,12 +3,6 @@ Update:
 apk update
 ```
 
-Install podman:
-```sh
-apk add podman
-apk add podman-compose
-```
-
 Install openssh-server:
 ```sh
 apk add openssh
@@ -34,4 +28,10 @@ apk add docker-compose
 Install make:
 ```sh
 apk add make
+```
+
+Install podman:
+```sh
+apk add podman
+apk add podman-compose
 ```
