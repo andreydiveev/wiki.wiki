@@ -3,6 +3,18 @@ Update:
 apk update
 ```
 
+Install openssh-server:
+```sh
+apk add openssh
+rc-service sshd start
+rc-update add sshd
+# vi /etc/ssh/sshd_config
+# PermitRootLogin prohibit-password
+# PasswordAuthentication no
+rc-service sshd restart
+rc-status | grep sshd
+```
+
 Install docker:
 ```sh
 apk add docker
@@ -16,16 +28,4 @@ apk add docker-compose
 Install make:
 ```sh
 apk add make
-```
-
-Install openssh-server:
-```sh
-apk add openssh
-rc-service sshd start
-rc-update add sshd
-# vi /etc/ssh/sshd_config
-# PermitRootLogin prohibit-password
-# PasswordAuthentication no
-rc-service sshd restart
-rc-status | grep sshd
 ```
