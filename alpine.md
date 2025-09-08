@@ -3,6 +3,12 @@ Update:
 apk update
 ```
 
+Install podman:
+```sh
+apk add podman
+apk add podman-compose
+```
+
 Install openssh-server:
 ```sh
 apk add openssh
