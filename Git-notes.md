@@ -1,3 +1,8 @@
+Create a new branch and checkout:
+```sh
+git checkout -b mybranch
+```
+
 Reset all uncommited changes:
 ```
 git checkout -- .
