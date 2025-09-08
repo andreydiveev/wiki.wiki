@@ -8,9 +8,9 @@ Install podman:
 apk add podman
 ```
 
-Install build-essential:
+Install make:
 ```sh
-apk add build-base
+apk add make
 ```
 
 Install openssh-server:
