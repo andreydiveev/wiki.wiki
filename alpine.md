@@ -34,4 +34,9 @@ Install podman:
 ```sh
 apk add podman
 apk add podman-compose
+# // compose.yml
+# x-podman:
+#    in_pod: false
+# services:
+# ...
 ```
