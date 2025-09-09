@@ -32,8 +32,11 @@ apk add make
 
 Install podman:
 ```sh
+apk add iptables
+
 apk add podman
 apk add podman-compose
+
 # // compose.yml
 # x-podman:
 #    in_pod: false
