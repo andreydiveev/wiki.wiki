@@ -1,3 +1,8 @@
+Abort stash apply conflict:
+```sh
+git reset --merge
+```
+---
 Create a new branch and checkout:
 ```sh
 git checkout -b mybranch
