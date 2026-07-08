@@ -4,3 +4,7 @@ Add user to sudoers (/etc/sudoers):
     %sudo   ALL=(ALL:ALL) ALL
     webmaster   ALL=NOPASSWD:ALL
 
+Via command:
+```shell
+echo "myuser ALL=(ALL:ALL) NOPASSWD:ALL" | sudo tee /etc/sudoers.d/myuser
+```
